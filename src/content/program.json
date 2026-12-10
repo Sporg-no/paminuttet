@@ -7299,6 +7299,705 @@
      ]
     }
    ]
+  },
+  {
+   "n": 11,
+   "title": "Topp 3",
+   "intro": "Topp 3: tyngste uke i blokka. Færre reps og tyngre vekter. Nytt: ski og BikeErg annethvert minutt, EMOM med tre stangøvelser til du ikke rekker minuttet, og 15-12-9-6-3 på fredag. Neste uke er testuke, med tirsdagen og fredagen fra uke 49 på nytt. Ingen tester på julaften.",
+   "gym": [
+    {
+     "short": "Man",
+     "day": "Mandag",
+     "name": "Annethvert",
+     "dur": "40–45 min",
+     "A": [
+      "2 runder: 250 m rolig ro, 10 luftknebøy, 10 utfall bakover, 10 PVC pass-throughs, 5 inchworms",
+      "Knebøy: tom stang × 5, deretter 3 sett som trapper opp mot arbeidsvekten"
+     ],
+     "B": {
+      "t": "Knebøy med pause",
+      "l": [
+       "Hver 3:00 × 5 sett: 3 reps med 2 s pause nede @ 75 % (RPE 8)",
+       "Grunnmur: goblet squat 5×5 med 2 s pause nede, tyngste kettlebell du klarer med god teknikk"
+      ]
+     },
+     "C": {
+      "fmt": "20:00 EMOM · ski og BikeErg annethvert minutt",
+      "timer": {
+       "t": "emom",
+       "m": 20
+      },
+      "rows": [
+       [
+        "Oddetallsminutter: ski",
+        "15/12 kal",
+        "14/11 kal",
+        "12/10 kal",
+        "10/8 kal",
+        "8/6 kal"
+       ],
+       [
+        "Partallsminutter: BikeErg",
+        "18/15 kal",
+        "16/13 kal",
+        "14/11 kal",
+        "11/9 kal",
+        "9/7 kal"
+       ],
+       [
+        "Resten av minuttet",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile"
+       ]
+      ],
+      "score": "Antall minutter du rakk kaloriene (maks 20). Rekker du ikke ett minutt, gå ned ett nivå resten av økta."
+     },
+     "D": [
+      "3 sett: 10 hip thrust med stang + 20 s sideplanke per side"
+     ]
+    },
+    {
+     "short": "Tir",
+     "day": "Tirsdag",
+     "name": "Femmeren",
+     "dur": "40–45 min",
+     "A": [
+      "2 runder: 200 m rolig løp, 10 push-ups, 10 band pull-aparts, 10 ring rows",
+      "2×5 benkpress med tom stang, deretter 2 sett som trapper opp"
+     ],
+     "B": {
+      "t": "Benkpress med pause + pull-ups med vekt",
+      "l": [
+       "5 supersett, 2:00 hvile: 3 benkpress med 1 s pause på brystet @ 77,5 % + 3 pull-ups med 5–10 kg",
+       "Uten vekt: 5 strict pull-ups",
+       "Grunnmur: DB-benkpress 5×6, tyngre enn forrige uke + ring rows 5×8"
+      ]
+     },
+     "C": {
+      "fmt": "Hver 5:00 × 4 · arbeid først, maks kalorier resten av runden",
+      "timer": {
+       "t": "every",
+       "each": 300,
+       "rounds": 4
+      },
+      "rows": [
+       [
+        "Toes-to-bar",
+        "15",
+        "12",
+        "15 hengende knehev",
+        "12 hengende knehev",
+        "15 liggende knehev"
+       ],
+       [
+        "Box jump over",
+        "12 (60/50 cm)",
+        "12 (60/50 cm)",
+        "12 step-over (50/40 cm)",
+        "10 step-over (50/40 cm)",
+        "10 step-ups (40 cm)"
+       ],
+       [
+        "DB snatch, vekslende",
+        "10 (22,5/15 kg)",
+        "10 (20/12,5 kg)",
+        "10 (15/10 kg)",
+        "10 (10/7,5 kg)",
+        "10 DB push press (7,5/5 kg)"
+       ],
+       [
+        "Resten av runden",
+        "Maks kal BikeErg",
+        "Maks kal BikeErg",
+        "Maks kal BikeErg",
+        "Maks kal BikeErg",
+        "Maks kal BikeErg, rolig tempo"
+       ]
+      ],
+      "score": "Kalorier totalt på BikeErg i de fire rundene."
+     },
+     "D": [
+      "3 supersett: 10 DB hammer curl + 12 diamond push-ups"
+     ]
+    },
+    {
+     "short": "Ons",
+     "day": "Onsdag",
+     "name": "Tre på stanga",
+     "dur": "40–45 min",
+     "A": [
+      "2 runder: 250 m ski, 10 PVC pass-throughs, 10 luftknebøy, 5 inchworms",
+      "Tom stang, 5 av hver: høy pull, muscle clean, frontknebøy, push press, split jerk"
+     ],
+     "B": {
+      "t": "Clean + split jerk",
+      "l": [
+       "Hver 2:00 × 6: 1 power clean + 1 split jerk @ 75 %",
+       "Prosenten gjelder power clean-maksen din",
+       "Grunnmur: hver 2:00 × 6: 1 DB power clean + 1 DB split jerk per side, tyngre enn forrige uke"
+      ]
+     },
+     "C": {
+      "fmt": "EMOM så lenge du klarer · maks 15:00 · samme stang hele veien",
+      "timer": {
+       "t": "emom",
+       "m": 15
+      },
+      "rows": [
+       [
+        "Power cleans",
+        "3 (60/40 kg)",
+        "3 (50/35 kg)",
+        "3 (40/30 kg)",
+        "3 (30/20 kg)",
+        "3 DB-cleans (10/7,5 kg)"
+       ],
+       [
+        "Frontknebøy",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3 DB-frontknebøy"
+       ],
+       [
+        "Push press",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3 DB push press"
+       ],
+       [
+        "Resten av minuttet",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile"
+       ]
+      ],
+      "score": "Minuttet du ikke rakk alle ni. Klarer du alle 15, gå opp 5 kg neste gang."
+     },
+     "D": [
+      "5 minutter mobilitet: skuldre og hofter"
+     ]
+    },
+    {
+     "short": "Tor",
+     "day": "Torsdag",
+     "name": "Motoren 11",
+     "dur": "40–45 min",
+     "A": [
+      "2 runder: 250 m BikeErg, 10 glute bridges, 10 good mornings med tom stang, 5 world’s greatest stretch per side",
+      "Markløft: 3 oppvarmingssett som trapper opp"
+     ],
+     "B": {
+      "t": "Markløft",
+      "l": [
+       "Hver 3:00 × 4 sett: 3 reps @ 77,5 % (RPE 8)",
+       "Grunnmur: KB-markløft 4×8, tyngste kettlebell du klarer med rett rygg"
+      ]
+     },
+     "C": {
+      "fmt": "Ro for tid · 3 × lang + 2 × kort · 2:00 hvile mellom",
+      "timer": {
+       "t": "up",
+       "cap": 24
+      },
+      "rows": [
+       [
+        "3 lange drag",
+        "1000 m",
+        "1000 m",
+        "800 m",
+        "700 m",
+        "500 m"
+       ],
+       [
+        "Deretter 2 korte drag",
+        "500 m",
+        "500 m",
+        "400 m",
+        "350 m",
+        "250 m"
+       ],
+       [
+        "Mellom hvert drag",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile"
+       ],
+       [
+        "Tempo",
+        "Like fort på alle tre lange",
+        "Like fort på alle tre lange",
+        "Like fort på alle tre lange",
+        "Jevnt, ikke maks",
+        "Rolig og jevnt"
+       ]
+      ],
+      "score": "Tid per drag. Mål: forskjell under 5 s mellom raskeste og tregeste lange drag."
+     },
+     "D": [
+      "5 minutter rolig sykkel + tøying av hofter"
+     ]
+    },
+    {
+     "short": "Fre",
+     "day": "Fredag",
+     "name": "Nedtellingen",
+     "dur": "40–45 min",
+     "A": [
+      "2 runder: 200 m løp, 10 PVC pass-throughs, 10 scap push-ups, 5 thorakalrotasjoner per side",
+      "2×5 strict press med tom stang, deretter 2 sett som trapper opp"
+     ],
+     "B": {
+      "t": "Strict press + pendlay-roing",
+      "l": [
+       "4 supersett, 2:00 hvile: 3 strict press @ 77,5 % + 6 pendlay-roing, tyngre enn forrige uke",
+       "Grunnmur: DB strict press 4×6 + DB-roing 4×8 per side"
+      ]
+     },
+     "C": {
+      "fmt": "For tid · 15-12-9-6-3 · tidsgrense 12:00",
+      "timer": {
+       "t": "up",
+       "cap": 12
+      },
+      "rows": [
+       [
+        "Ground to overhead (clean + jerk)",
+        "50/35 kg",
+        "40/30 kg",
+        "30/20 kg",
+        "DB, 12,5/7,5 kg",
+        "DB, 7,5/5 kg"
+       ],
+       [
+        "Ski etter hvert sett",
+        "8/6 kal",
+        "8/6 kal",
+        "7/5 kal",
+        "6/4 kal",
+        "5/4 kal"
+       ]
+      ],
+      "score": "Tid. Prøv å ta hvert sett uten pause."
+     },
+     "D": [
+      "3 sett: 10 lette DB Arnold press + 15 band pull-aparts"
+     ]
+    },
+    {
+     "short": "Lør",
+     "day": "Lørdag",
+     "name": "Trettito",
+     "dur": "Valgfri",
+     "optional": true,
+     "A": [
+      "8 minutter rolig: 3 minutter ski, 2 runder med 5 burpees, 10 KB-sving og 10 luftknebøy"
+     ],
+     "B": null,
+     "C": {
+      "fmt": "32:00 EMOM · 8 runder · partnervariant: bytt hvert minutt",
+      "timer": {
+       "t": "emom",
+       "m": 32
+      },
+      "rows": [
+       [
+        "1: Ski",
+        "14/12 kal",
+        "13/11 kal",
+        "12/10 kal",
+        "10/8 kal",
+        "8/6 kal"
+       ],
+       [
+        "2: Burpees",
+        "12",
+        "10",
+        "9",
+        "7",
+        "6 step-back"
+       ],
+       [
+        "3: KB-sving",
+        "20 amerikansk (24/16 kg)",
+        "20 amerikansk (20/12 kg)",
+        "20 russisk (16/12 kg)",
+        "16 russisk (12/8 kg)",
+        "15 KB-markløft (12/8 kg)"
+       ],
+       [
+        "4: Wallballs",
+        "18 (9/6 kg)",
+        "16 (9/6 kg)",
+        "15 (6/4 kg)",
+        "12 (6/4 kg)",
+        "10 (4/3 kg)"
+       ]
+      ],
+      "score": "Fullførte minutter (maks 32)."
+     },
+     "D": [
+      "10 minutter rolig nedtrapping"
+     ]
+    }
+   ],
+   "home": [
+    {
+     "short": "Man",
+     "day": "Mandag",
+     "name": "Annethvert Hjemme",
+     "dur": "25–30 min",
+     "A": [
+      "Standard oppvarming, 4 minutter",
+      "2×8 sekk-knebøy i rolig tempo"
+     ],
+     "B": {
+      "t": "Sekk-knebøy i sakte tempo",
+      "l": [
+       "4×8 med 3 s ned og 1 s pause nede, 60 s hvile",
+       "Grunnmur: knebøy ned til stol, 4×8 med 3 s ned",
+       "Med vekt: tyngste sekk du har, foran brystet"
+      ]
+     },
+     "C": {
+      "fmt": "20:00 EMOM · to øvelser annethvert minutt",
+      "timer": {
+       "t": "emom",
+       "m": 20
+      },
+      "rows": [
+       [
+        "Oddetallsminutter: burpees",
+        "10",
+        "9",
+        "8",
+        "6",
+        "5 step-back"
+       ],
+       [
+        "Partallsminutter: knebøyhopp",
+        "15",
+        "14",
+        "12 luftknebøy i høyt tempo",
+        "12 luftknebøy",
+        "10 knebøy ned til stol"
+       ],
+       [
+        "Resten av minuttet",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile"
+       ]
+      ],
+      "score": "Antall minutter du rakk repsene (maks 20)."
+     },
+     "D": [
+      "3 sett: 15 seteløft + 20 s sideplanke per side"
+     ]
+    },
+    {
+     "short": "Tir",
+     "day": "Tirsdag",
+     "name": "Femmeren Hjemme",
+     "dur": "25–30 min",
+     "A": [
+      "Standard oppvarming, 4 minutter",
+      "200 m rolig løp"
+     ],
+     "B": {
+      "t": "Push-ups med pause",
+      "l": [
+       "5 sett: så mange push-ups du klarer med 1 s pause nede, minus 2. 90 s hvile",
+       "Grunnmur: push-ups mot benk med pause, 5×6"
+      ]
+     },
+     "C": {
+      "fmt": "Hver 5:00 × 4 · arbeid først, maks knebøyhopp resten av runden",
+      "timer": {
+       "t": "every",
+       "each": 300,
+       "rounds": 4
+      },
+      "rows": [
+       [
+        "Sekk-thrusters",
+        "12 (sekk 10 kg)",
+        "12 (sekk 8 kg)",
+        "10 (sekk 5 kg)",
+        "10 uten sekk",
+        "8 luftknebøy"
+       ],
+       [
+        "Burpees over sekken",
+        "10",
+        "9",
+        "8",
+        "6",
+        "6 step-back"
+       ],
+       [
+        "Utfallshopp, tell hvert bein",
+        "20",
+        "20",
+        "16 utfall bakover",
+        "14 utfall bakover",
+        "12 utfall med støtte"
+       ],
+       [
+        "Resten av runden",
+        "Maks knebøyhopp",
+        "Maks knebøyhopp",
+        "Maks luftknebøy",
+        "Maks luftknebøy",
+        "Maks knebøy ned til stol"
+       ]
+      ],
+      "score": "Knebøy totalt i de fire rundene."
+     },
+     "D": [
+      "3 sett: 10 dips på stol + 20 s hollow hold"
+     ]
+    },
+    {
+     "short": "Ons",
+     "day": "Onsdag",
+     "name": "Tre med sekken",
+     "dur": "25–30 min",
+     "A": [
+      "Standard oppvarming, 4 minutter",
+      "2×5 av hver med sekken: fra gulvet til brystet, frontknebøy, press over hodet"
+     ],
+     "B": {
+      "t": "Bordroing",
+      "l": [
+       "4×8 bordroing med 3 s ned, 60 s hvile",
+       "Grunnmur: bordroing med bøyde knær, 4×6",
+       "Med vekt: sekk-roing, foroverbøyd, 4×10"
+      ]
+     },
+     "C": {
+      "fmt": "EMOM så lenge du klarer · maks 15:00 · samme sekk hele veien",
+      "timer": {
+       "t": "emom",
+       "m": 15
+      },
+      "rows": [
+       [
+        "Sekk fra gulvet til brystet",
+        "5 (sekk 10 kg)",
+        "5 (sekk 8 kg)",
+        "5 (sekk 5 kg)",
+        "4 (sekk 5 kg)",
+        "4 sekk-markløft (5 kg)"
+       ],
+       [
+        "Frontknebøy med sekken",
+        "5",
+        "5",
+        "5",
+        "4",
+        "4 ned til stol"
+       ],
+       [
+        "Press over hodet",
+        "5",
+        "5",
+        "5",
+        "4",
+        "4 uten sekk"
+       ],
+       [
+        "Resten av minuttet",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile"
+       ]
+      ],
+      "score": "Minuttet du ikke rakk alle repsene. Klarer du alle 15, legg mer i sekken neste gang."
+     },
+     "D": [
+      "3 sett: 10 superman + 30 s planke"
+     ]
+    },
+    {
+     "short": "Tor",
+     "day": "Torsdag",
+     "name": "Motoren Hjemme 11",
+     "dur": "25–30 min",
+     "A": [
+      "Standard oppvarming, 4 minutter",
+      "2×5 rolige burpees"
+     ],
+     "B": {
+      "t": "Rumensk markløft på ett bein",
+      "l": [
+       "4×8 per side med sekken, 3 s ned, 45 s hvile",
+       "Grunnmur: samme med én hånd på veggen"
+      ]
+     },
+     "C": {
+      "fmt": "Løp for tid · 3 × lang + 2 × kort · 2:00 hvile mellom",
+      "timer": {
+       "t": "up",
+       "cap": 24
+      },
+      "rows": [
+       [
+        "3 lange drag",
+        "800 m",
+        "800 m",
+        "600 m",
+        "500 m",
+        "400 m rask gange"
+       ],
+       [
+        "Deretter 2 korte drag",
+        "400 m",
+        "400 m",
+        "300 m",
+        "250 m",
+        "200 m rask gange"
+       ],
+       [
+        "Mellom hvert drag",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile"
+       ],
+       [
+        "Tempo",
+        "Like fort på alle tre lange",
+        "Like fort på alle tre lange",
+        "Like fort på alle tre lange",
+        "Jevnt, ikke maks",
+        "Rolig og jevnt"
+       ]
+      ],
+      "score": "Tid per drag. Mål: forskjell under 10 s mellom raskeste og tregeste lange drag."
+     },
+     "D": [
+      "5 minutter rolig gåtur eller tøying"
+     ]
+    },
+    {
+     "short": "Fre",
+     "day": "Fredag",
+     "name": "Nedtellingen Hjemme",
+     "dur": "25–30 min",
+     "A": [
+      "Standard oppvarming, 4 minutter",
+      "2×6 pike push-ups"
+     ],
+     "B": {
+      "t": "Skulder og mage",
+      "l": [
+       "4 supersett, 60 s hvile: 8 pike push-ups med føttene på stol + 12 hollow rocks",
+       "Grunnmur: 6 pike push-ups med hendene på stol + 20 s hollow hold med bøyde knær"
+      ]
+     },
+     "C": {
+      "fmt": "For tid · 15-12-9-6-3 · tidsgrense 12:00",
+      "timer": {
+       "t": "up",
+       "cap": 12
+      },
+      "rows": [
+       [
+        "Sekk-thrusters",
+        "Sekk 10 kg",
+        "Sekk 8 kg",
+        "Sekk 5 kg",
+        "Uten sekk",
+        "Luftknebøy"
+       ],
+       [
+        "Burpees etter hvert sett",
+        "5",
+        "5",
+        "4",
+        "3",
+        "3 step-back"
+       ]
+      ],
+      "score": "Tid. Prøv å ta hvert sett uten pause."
+     },
+     "D": [
+      "3 sett: 12 seteløft + 30 s planke"
+     ]
+    },
+    {
+     "short": "Lør",
+     "day": "Lørdag",
+     "name": "Tjuefire Hjemme",
+     "dur": "Valgfri",
+     "optional": true,
+     "A": [
+      "Standard oppvarming, 4 minutter"
+     ],
+     "B": null,
+     "C": {
+      "fmt": "24:00 EMOM · 6 runder · partnervariant: bytt hvert minutt",
+      "timer": {
+       "t": "emom",
+       "m": 24
+      },
+      "rows": [
+       [
+        "1: Burpees",
+        "10",
+        "9",
+        "8",
+        "6",
+        "5 step-back"
+       ],
+       [
+        "2: Sekk-svinger mellom beina",
+        "20 (sekk 10 kg)",
+        "20 (sekk 8 kg)",
+        "18 (sekk 5 kg)",
+        "15 (sekk 5 kg)",
+        "15 seteløft"
+       ],
+       [
+        "3: Mountain climbers, tell hvert bein",
+        "40",
+        "36",
+        "30",
+        "24",
+        "20 i rolig tempo"
+       ],
+       [
+        "4: Utfall bakover, vekslende",
+        "20 med sekk",
+        "20 med sekk",
+        "18",
+        "16",
+        "12 med støtte"
+       ]
+      ],
+      "score": "Fullførte minutter (maks 24)."
+     },
+     "D": [
+      "10 minutter rolig nedtrapping"
+     ]
+    }
+   ]
   }
  ]
 }
