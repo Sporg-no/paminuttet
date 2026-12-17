@@ -7998,6 +7998,680 @@
      ]
     }
    ]
+  },
+  {
+   "n": 12,
+   "title": "Test 3",
+   "intro": "Test 3: siste uke i blokka og i året. Trinnene og Kjeden fra uke 49 gjentas mandag og onsdag, med samme nivå som sist. Alle testene er ferdige før julaften. Julaften og 1. juledag er valgfrie og rolige. Legg inn de nye 3RM-ene under «Dine maks», så regnes vektene i neste blokk ut fra dem.",
+   "gym": [
+    {
+     "short": "Man",
+     "day": "Mandag",
+     "name": "Trinnene (gjentak)",
+     "dur": "40–45 min",
+     "benchmark": true,
+     "A": [
+      "2 runder: 250 m rolig ro, 10 luftknebøy, 10 utfall bakover, 10 PVC pass-throughs, 5 inchworms",
+      "Knebøy: tom stang × 5, deretter 2 lette sett"
+     ],
+     "B": {
+      "t": "Knebøy 3RM",
+      "l": [
+       "Bygg til en tung 3RM på 15 minutter. Hvil 2–3 minutter mellom de tunge settene.",
+       "Grunnmur: bygg over 4 sett til en tung goblet squat × 8"
+      ]
+     },
+     "C": {
+      "fmt": "3 runder 2-4-6-8-10 · 2:00 hvile mellom rundene · samme nivå som i uke 49",
+      "timer": {
+       "t": "up",
+       "cap": 0
+      },
+      "rows": [
+       [
+        "Reps per runde",
+        "2-4-6-8-10",
+        "2-4-6-8-10",
+        "2-4-6-8-10",
+        "2-4-6-8",
+        "2-4-6-8"
+       ],
+       [
+        "KB squat clean",
+        "24/16 kg",
+        "20/12 kg",
+        "16/12 kg",
+        "12/8 kg",
+        "Goblet squat (8/6 kg)"
+       ],
+       [
+        "Burpees over kettlebellen",
+        "Samme antall",
+        "Samme antall",
+        "Samme antall",
+        "Samme antall",
+        "Step-back, samme antall"
+       ]
+      ],
+      "score": "Tid på hver runde. Sammenlign med uke 49."
+     },
+     "D": [
+      "5 minutter mobilitet: hofter og brystrygg"
+     ]
+    },
+    {
+     "short": "Tir",
+     "day": "Tirsdag",
+     "name": "Benk og clean",
+     "dur": "35–40 min",
+     "benchmark": true,
+     "A": [
+      "2 runder: 200 m rolig løp, 10 push-ups, 10 band pull-aparts, 10 ring rows",
+      "2×10 benkpress med tom stang"
+     ],
+     "B": {
+      "t": "Benkpress 3RM + pull-up-test",
+      "l": [
+       "Bygg til en tung 3RM på 12 minutter",
+       "Deretter: ett sett maks strict pull-ups",
+       "Grunnmur: DB-benkpress, bygg til en tung × 8, og maks ring rows på 1:00"
+      ]
+     },
+     "C": {
+      "fmt": "EMOM 10 · power clean, bygg til en tung singel",
+      "timer": {
+       "t": "emom",
+       "m": 10
+      },
+      "rows": [
+       [
+        "Hvert minutt",
+        "1 power clean",
+        "1 power clean",
+        "1 power clean",
+        "1 power clean",
+        "3 DB power cleans, lett til moderat"
+       ],
+       [
+        "Slik bygger du",
+        "Start på 60 %, øk 2,5–5 kg når repen går lett",
+        "Start på 60 %, øk 2,5–5 kg når repen går lett",
+        "Start på 60 %, øk 2,5–5 kg når repen går lett",
+        "Start lett, øk når teknikken sitter",
+        "Samme vekt hele veien"
+       ]
+      ],
+      "score": "Tyngste power clean med god teknikk. Legg den inn under «Dine maks»."
+     },
+     "D": [
+      "3 supersett: 10 DB hammer curl + 12 diamond push-ups"
+     ]
+    },
+    {
+     "short": "Ons",
+     "day": "Onsdag",
+     "name": "Kjeden (gjentak)",
+     "dur": "40–45 min",
+     "benchmark": true,
+     "A": [
+      "2 runder: 200 m løp, 10 PVC pass-throughs, 10 scap push-ups, 5 thorakalrotasjoner per side",
+      "2×10 strict press med tom stang"
+     ],
+     "B": {
+      "t": "Strict press 3RM",
+      "l": [
+       "Bygg til en tung 3RM på 12 minutter",
+       "Grunnmur: DB strict press, bygg til en tung × 8"
+      ]
+     },
+     "C": {
+      "fmt": "For tid · tidsgrense 18:00 · samme nivå som i uke 49",
+      "timer": {
+       "t": "up",
+       "cap": 18
+      },
+      "rows": [
+       [
+        "Ski",
+        "750 m",
+        "750 m",
+        "600 m",
+        "500 m",
+        "400 m"
+       ],
+       [
+        "DB snatch, vekslende",
+        "30 (22,5/15 kg)",
+        "30 (20/12,5 kg)",
+        "30 (15/10 kg)",
+        "20 (10/7,5 kg)",
+        "20 DB push press (7,5/5 kg)"
+       ],
+       [
+        "Box jump over",
+        "20 (60/50 cm)",
+        "20 (60/50 cm)",
+        "20 step-over (50/40 cm)",
+        "15 step-over (50/40 cm)",
+        "15 step-ups (40 cm)"
+       ],
+       [
+        "Toes-to-bar",
+        "15",
+        "12",
+        "15 hengende knehev",
+        "12 hengende knehev",
+        "15 liggende knehev"
+       ],
+       [
+        "Ski",
+        "750 m",
+        "750 m",
+        "600 m",
+        "500 m",
+        "400 m"
+       ]
+      ],
+      "score": "Tid. Sammenlign med uke 49."
+     },
+     "D": [
+      "3 sett: 15 band pull-aparts + 20 s sideplanke per side"
+     ]
+    },
+    {
+     "short": "Tor",
+     "day": "Julaften",
+     "name": "Julaftenminuttet",
+     "dur": "Valgfri, 20 min",
+     "optional": true,
+     "A": [
+      "5 minutter rolig: 2 minutter jogg eller sykkel, 10 luftknebøy, 10 push-ups, 10 utfall"
+     ],
+     "B": null,
+     "C": {
+      "fmt": "20:00 EMOM · 5 runder · rolig, RPE 5–6",
+      "timer": {
+       "t": "emom",
+       "m": 20
+      },
+      "rows": [
+       [
+        "1: Maskin eller jogg",
+        "Ski, ro eller BikeErg i 40 s",
+        "Ski, ro eller BikeErg i 40 s",
+        "Ski, ro eller BikeErg i 40 s",
+        "Ski, ro eller BikeErg i 30 s",
+        "Rask gange i 30 s"
+       ],
+       [
+        "2: Burpees",
+        "8",
+        "7",
+        "6",
+        "5",
+        "5 step-back"
+       ],
+       [
+        "3: KB-sving",
+        "15 (20/12 kg)",
+        "15 (16/12 kg)",
+        "15 (16/8 kg)",
+        "12 (12/8 kg)",
+        "12 KB-markløft"
+       ],
+       [
+        "4: Planke",
+        "40 s",
+        "40 s",
+        "30 s",
+        "30 s",
+        "20 s"
+       ]
+      ],
+      "score": "Ingen. Ferdig før julematen."
+     },
+     "D": [
+      "God jul."
+     ]
+    },
+    {
+     "short": "Fre",
+     "day": "1. juledag",
+     "name": "Juledagsturen",
+     "dur": "Valgfri, 30 min",
+     "optional": true,
+     "A": [
+      "Ingen oppvarming. Ut døra."
+     ],
+     "B": null,
+     "C": {
+      "fmt": "30:00 rolig · du skal kunne prate",
+      "timer": {
+       "t": "up",
+       "cap": 30
+      },
+      "rows": [
+       [
+        "Aktivitet",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Rask gåtur eller rolig jogg",
+        "Rask gåtur",
+        "Gåtur"
+       ],
+       [
+        "Tempo",
+        "Sone 2",
+        "Sone 2",
+        "Sone 2",
+        "Rolig",
+        "Rolig"
+       ]
+      ],
+      "score": "Ingen."
+     },
+     "D": [
+      "5 minutter tøying: hofter, legger og bryst"
+     ]
+    },
+    {
+     "short": "Lør",
+     "day": "Lørdag",
+     "name": "Kaloriutfordringen (gjentak)",
+     "dur": "Valgfri",
+     "optional": true,
+     "benchmark": true,
+     "A": [
+      "2 runder: 250 m BikeErg, 10 glute bridges, 10 good mornings med tom stang, 5 world’s greatest stretch per side",
+      "Markløft: 3 oppvarmingssett"
+     ],
+     "B": {
+      "t": "Markløft 3RM",
+      "l": [
+       "Bygg til en tung 3RM på 15 minutter. Sammenlign med forrige testuke.",
+       "Grunnmur: bygg over 4 sett til en tung KB-markløft × 10",
+       "Hvil 5 minutter før C."
+      ]
+     },
+     "C": {
+      "fmt": "5 × AMRAP 3:00 · 2:00 hvile mellom · samme nivå som i uke 49",
+      "timer": {
+       "t": "every",
+       "each": 300,
+       "rounds": 5
+      },
+      "rows": [
+       [
+        "Først",
+        "15 burpee box jumps (60/50 cm)",
+        "12 burpee box jumps (60/50 cm)",
+        "12 burpees + step-up (50/40 cm)",
+        "10 burpees + step-up (40 cm)",
+        "8 step-back burpees"
+       ],
+       [
+        "Resten av de 3 minuttene",
+        "Maks kal BikeErg",
+        "Maks kal BikeErg",
+        "Maks kal BikeErg",
+        "Maks kal BikeErg",
+        "Maks kal BikeErg, rolig tempo"
+       ],
+       [
+        "Deretter",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile"
+       ]
+      ],
+      "score": "Kalorier totalt på BikeErg. Nullstill skjermen hver runde. Sammenlign med uke 49."
+     },
+     "D": [
+      "10 minutter rolig nedtrapping og mobilitet"
+     ]
+    }
+   ],
+   "home": [
+    {
+     "short": "Man",
+     "day": "Mandag",
+     "name": "Trinnene Hjemme (gjentak)",
+     "dur": "25–30 min",
+     "benchmark": true,
+     "A": [
+      "Standard oppvarming, 4 minutter",
+      "2×10 luftknebøy i rolig tempo"
+     ],
+     "B": {
+      "t": "Test: maks knebøy på 2:00",
+      "l": [
+       "Maks luftknebøy på 2:00. Hofta under kneet og strake bein på toppen.",
+       "Grunnmur: maks knebøy ned til stol på 2:00",
+       "Hvil 3 minutter før C."
+      ]
+     },
+     "C": {
+      "fmt": "3 runder 2-4-6-8-10 · 2:00 hvile mellom rundene · samme nivå som i uke 49",
+      "timer": {
+       "t": "up",
+       "cap": 0
+      },
+      "rows": [
+       [
+        "Reps per runde",
+        "2-4-6-8-10",
+        "2-4-6-8-10",
+        "2-4-6-8-10",
+        "2-4-6-8",
+        "2-4-6-8"
+       ],
+       [
+        "Sekk fra gulvet til brystet + knebøy",
+        "Sekk 10 kg",
+        "Sekk 8 kg",
+        "Sekk 5 kg",
+        "Sekk 5 kg",
+        "Luftknebøy"
+       ],
+       [
+        "Burpees over sekken",
+        "Samme antall",
+        "Samme antall",
+        "Samme antall",
+        "Samme antall",
+        "Step-back, samme antall"
+       ]
+      ],
+      "score": "Tid på hver runde. Sammenlign med uke 49."
+     },
+     "D": [
+      "5 minutter mobilitet: hofter og brystrygg"
+     ]
+    },
+    {
+     "short": "Tir",
+     "day": "Tirsdag",
+     "name": "Push-up-testen 3",
+     "dur": "20–25 min",
+     "benchmark": true,
+     "A": [
+      "Standard oppvarming, 4 minutter",
+      "2×5 push-ups i rolig tempo"
+     ],
+     "B": {
+      "t": "Test: maks push-ups",
+      "l": [
+       "Ett sett med maks push-ups: brystet i gulvet og strake armer på toppen. Settet er over når formen brekker.",
+       "Grunnmur: maks push-ups mot benk",
+       "Hvil 3 minutter før C."
+      ]
+     },
+     "C": {
+      "fmt": "12:00 EMOM · 3 runder · rolig, RPE 6",
+      "timer": {
+       "t": "emom",
+       "m": 12
+      },
+      "rows": [
+       [
+        "1: Burpees",
+        "8",
+        "7",
+        "6",
+        "5",
+        "5 step-back"
+       ],
+       [
+        "2: Utfall bakover, vekslende",
+        "20",
+        "16",
+        "14",
+        "12",
+        "10 med støtte"
+       ],
+       [
+        "3: Mountain climbers, tell hvert bein",
+        "30",
+        "28",
+        "24",
+        "20",
+        "16 i rolig tempo"
+       ],
+       [
+        "4: Hollow hold",
+        "30 s",
+        "30 s",
+        "25 s",
+        "20 s",
+        "20 s med bøyde knær"
+       ]
+      ],
+      "score": "Antall push-ups i testen. Sammenlign med forrige testuke."
+     },
+     "D": [
+      "3 sett: 10 dips på stol + 20 s sideplanke per side"
+     ]
+    },
+    {
+     "short": "Ons",
+     "day": "Onsdag",
+     "name": "Kjeden Hjemme (gjentak)",
+     "dur": "25–30 min",
+     "benchmark": true,
+     "A": [
+      "Standard oppvarming, 4 minutter",
+      "2×6 pike push-ups"
+     ],
+     "B": {
+      "t": "Skulder, lett",
+      "l": [
+       "3×6 pike push-ups i rolig tempo",
+       "Grunnmur: 3×6 pike push-ups med hendene på stol"
+      ]
+     },
+     "C": {
+      "fmt": "For tid · tidsgrense 16:00 · samme nivå som i uke 49",
+      "timer": {
+       "t": "up",
+       "cap": 16
+      },
+      "rows": [
+       [
+        "Løp",
+        "400 m",
+        "400 m",
+        "300 m",
+        "200 m",
+        "200 m"
+       ],
+       [
+        "Sekk-thrusters",
+        "30 (sekk 10 kg)",
+        "30 (sekk 8 kg)",
+        "25 (sekk 5 kg)",
+        "20 uten sekk",
+        "20 luftknebøy"
+       ],
+       [
+        "Utfall, tell hvert bein",
+        "30 utfallshopp",
+        "30 utfallshopp",
+        "24 utfall bakover",
+        "20 utfall bakover",
+        "16 utfall bakover med støtte"
+       ],
+       [
+        "Sekk-roing, foroverbøyd",
+        "30 (sekk 10 kg)",
+        "30 (sekk 8 kg)",
+        "25 (sekk 5 kg)",
+        "20 bordroing",
+        "16 bordroing med bøyde knær"
+       ],
+       [
+        "Løp",
+        "400 m",
+        "400 m",
+        "300 m",
+        "200 m",
+        "200 m"
+       ]
+      ],
+      "score": "Tid. Sammenlign med uke 49."
+     },
+     "D": [
+      "3 sett: 12 seteløft + 30 s planke"
+     ]
+    },
+    {
+     "short": "Tor",
+     "day": "Julaften",
+     "name": "Julaftenminuttet Hjemme",
+     "dur": "Valgfri, 20 min",
+     "optional": true,
+     "A": [
+      "Standard oppvarming, 4 minutter"
+     ],
+     "B": null,
+     "C": {
+      "fmt": "16:00 EMOM · 4 runder · rolig, RPE 5–6",
+      "timer": {
+       "t": "emom",
+       "m": 16
+      },
+      "rows": [
+       [
+        "1: Jumping jacks",
+        "40",
+        "35",
+        "30",
+        "25",
+        "30 s marsj på stedet"
+       ],
+       [
+        "2: Luftknebøy",
+        "15",
+        "15",
+        "12",
+        "12",
+        "10 ned til stol"
+       ],
+       [
+        "3: Push-ups",
+        "10",
+        "8",
+        "8 på knær",
+        "6 på knær",
+        "6 mot benk"
+       ],
+       [
+        "4: Planke",
+        "40 s",
+        "40 s",
+        "30 s",
+        "30 s",
+        "20 s"
+       ]
+      ],
+      "score": "Ingen. Ferdig før julematen."
+     },
+     "D": [
+      "God jul."
+     ]
+    },
+    {
+     "short": "Fre",
+     "day": "1. juledag",
+     "name": "Juledagsturen Hjemme",
+     "dur": "Valgfri, 30 min",
+     "optional": true,
+     "A": [
+      "Ingen oppvarming. Ut døra."
+     ],
+     "B": null,
+     "C": {
+      "fmt": "30:00 rolig · du skal kunne prate",
+      "timer": {
+       "t": "up",
+       "cap": 30
+      },
+      "rows": [
+       [
+        "Aktivitet",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Rask gåtur eller rolig jogg",
+        "Rask gåtur",
+        "Gåtur"
+       ],
+       [
+        "Tempo",
+        "Sone 2",
+        "Sone 2",
+        "Sone 2",
+        "Rolig",
+        "Rolig"
+       ]
+      ],
+      "score": "Ingen."
+     },
+     "D": [
+      "5 minutter tøying: hofter, legger og bryst"
+     ]
+    },
+    {
+     "short": "Lør",
+     "day": "Lørdag",
+     "name": "Utfordringen Hjemme (gjentak)",
+     "dur": "Valgfri",
+     "optional": true,
+     "benchmark": true,
+     "A": [
+      "Standard oppvarming, 4 minutter"
+     ],
+     "B": null,
+     "C": {
+      "fmt": "5 × AMRAP 3:00 · 2:00 hvile mellom · samme nivå som i uke 49",
+      "timer": {
+       "t": "every",
+       "each": 300,
+       "rounds": 5
+      },
+      "rows": [
+       [
+        "Først",
+        "12 burpees",
+        "10 burpees",
+        "8 burpees",
+        "6 burpees",
+        "6 step-back burpees"
+       ],
+       [
+        "Resten av de 3 minuttene",
+        "Maks knebøyhopp",
+        "Maks knebøyhopp",
+        "Maks luftknebøy",
+        "Maks luftknebøy",
+        "Maks knebøy ned til stol"
+       ],
+       [
+        "Deretter",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile",
+        "2:00 hvile"
+       ]
+      ],
+      "score": "Knebøy totalt i alle fem rundene. Sammenlign med uke 49."
+     },
+     "D": [
+      "10 minutter rolig nedtrapping"
+     ]
+    }
+   ]
   }
  ]
 }
