@@ -13,32 +13,41 @@ const WORDS = ['før ungene våkner', 'før jobb', 'i lunsjpausen', 'på hotellr
 const STARTS = [{ l: '05:30', m: 330 }, { l: '06:00', m: 360 }, { l: '06:30', m: 390 }, { l: '07:00', m: 420 }, { l: '20:30', m: 1230 }];
 const PAUSER = [['Etter frokost', 480], ['Lunsj', 690], ['Mens middagen koker', 990]] as [string, number][];
 const LVLS = ['Grunnmur', 'Nivå 1', 'Nivå 2', 'Nivå 3', 'Nivå 4'];
-const FIRST = ['1 step-back', '2 step-back', '2', '3', '4'];
+const SPOR = ['Hjemme', 'Gym'];
+const FIRST = { hjemme: { t: 'BURPEE-STIGEN', mv: 'burpees', v: ['1', '2', '2', '3', '4'] }, gym: { t: 'KALORISTIGEN', mv: 'kal ro', v: ['2', '3', '4', '6', '8'] } };
 /** Samme økt som mandag i Startuka. Rekkefølge: Grunnmur → Nivå 4. */
-const EX = [
-  { m: '0–2', mv: 'Oppstart', v: ['Rolig', 'Rolig', 'Rolig', 'Rolig', 'Rolig'] },
-  { m: '2–4', mv: 'Knebøy', v: ['Maks', 'Maks', 'Maks', 'Maks', 'Maks'] },
-  { m: '4–5', mv: 'Hvile', v: ['1:00', '1:00', '1:00', '1:00', '1:00'] },
-  { m: '5–10', mv: 'Sekk-roing', v: ['8', '8', '10', '12', '15'] },
-  { m: '', mv: 'Hollow hold, annethvert minutt', v: ['20 s', '20 s', '25 s', '30 s', '35 s'] },
-];
+const EX = {
+  hjemme: { name: 'Knebøytesten', rows: [
+    { m: '0–2', mv: 'Oppstart', v: ['Rolig', 'Rolig', 'Rolig', 'Rolig', 'Rolig'] },
+    { m: '2–4', mv: 'Knebøy', v: ['Maks', 'Maks', 'Maks', 'Maks', 'Maks'] },
+    { m: '4–5', mv: 'Hvile', v: ['1:00', '1:00', '1:00', '1:00', '1:00'] },
+    { m: '5–10', mv: 'Sekk-roing', v: ['8', '8', '10', '12', '15'] },
+    { m: '', mv: 'Hollow hold, annethvert minutt', v: ['20 s', '20 s', '25 s', '30 s', '35 s'] },
+  ] },
+  gym: { name: 'Tunge treere', rows: [
+    { m: '0–1', mv: 'Rolig ro', v: ['1:00', '1:00', '1:00', '1:00', '1:00'] },
+    { m: '1–4', mv: 'Knebøy, opp i vekt', v: ['3 sett', '3 sett', '3 sett', '3 sett', '3 sett'] },
+    { m: '4–10', mv: 'Knebøy, hvert minutt', v: ['6 goblet', '3 reps', '3 reps', '3 reps', '3 reps'] },
+    { m: '', mv: 'Vekt', v: ['10 kg', '60 %', '65 %', '70 %', '75 %'] },
+  ] },
+};
 const FAQ = [
-  { q: 'Hva trenger jeg av utstyr?', a: 'Gulv, en stol og en ryggsekk du fyller med bøker eller vannflasker. På Grunnmur bruker du en benk eller stol som støtte.' },
-  { q: 'Er 10 minutter nok?', a: 'Nok til å komme i gang og bli i bedre form hvis du gjør lite i dag. Det erstatter ikke rådet om 150 minutter moderat aktivitet i uka, så gå, sykle og bruk kroppen ellers også. Vil du bli sterkest mulig i tunge løft, trenger du vektstang og lengre økter.' },
-  { q: 'Hvorfor gikk dere bort fra lange økter?', a: 'Fram til uke 52 var øktene på 25–45 minutter, i ett spor for gym og ett for hjemme. En økt som er for lang for hverdagen, blir ikke gjort. Nå er det ett spor, 10 minutter og ingen reisevei.' },
+  { q: 'Hva trenger jeg av utstyr?', a: 'Hjemme: gulv, en stol og en ryggsekk du fyller med bøker eller vannflasker. Gym: stang og stativ, romaskin, ski eller sykkel, wallball og manualer eller kettlebell. Du kan bytte versjon fra dag til dag.' },
+  { q: 'Er 10 minutter nok?', a: 'Nok til å komme i gang og bli i bedre form hvis du gjør lite i dag. Det erstatter ikke rådet om 150 minutter moderat aktivitet i uka, så gå, sykle og bruk kroppen ellers også. Gym-versjonen har stang, men vil du bli sterkest mulig, trenger du flere sett og lengre hvile enn 10 minutter gir plass til.' },
+  { q: 'Hvorfor gikk dere bort fra lange økter?', a: 'Fram til uke 52 var øktene på 25–45 minutter. En økt som er for lang for hverdagen, blir ikke gjort. Nå er de på 10 minutter, og du velger hjemme eller gym.' },
   { q: 'Hva er minuttpauser?', a: 'Tre ganger ett minutt med enkle øvelser, spredt utover dagen. Du starter klokka eller huker av når de er tatt.' },
   { q: 'Hvordan fungerer prøveperioden?', a: 'Du får 7 dager gratis. Du får en påminnelse på e-post på dag 5, og kortet belastes først på dag 8. Avslutter du før det, betaler du ingenting.' },
   { q: 'Kan jeg avslutte når jeg vil?', a: 'Ja. Du avslutter under Min side. Tilgangen varer ut perioden du har betalt for.' },
   { q: 'Hva med angreretten?', a: 'Du får tilgang med en gang. Ved kjøp samtykker du til at leveringen starter umiddelbart, og at 14 dagers angrerett da faller bort. Prøveperioden gir deg 7 dager til å bestemme deg.' },
 ];
-const MQ = ['10 minutter', 'Knebøy', 'Burpees', 'Push-ups', 'Sekk-roing', 'Utfall', 'Planke', 'Minuttpause', 'Hollow hold', 'Mountain climbers'];
+const MQ = ['10 minutter', 'Knebøy', 'Burpees', 'Push-ups', 'Sekk-roing', 'Wallballs', 'Ro', 'Utfall', 'Planke', 'Minuttpause', 'Hollow hold', 'Mountain climbers'];
 const VIDEOS = [
   { f: '01-kaffetrakteren', meta: 'ØKT 01 · 10 MIN · KROPPSVEKT', name: 'Kaffetrakteren' },
   { f: '09-svingen', meta: 'ØKT 09 · 10 MIN · KETTLEBELL', name: 'Svingen' },
   { f: '15-thrusteren', meta: 'ØKT 15 · 12 MIN · MANUALER', name: 'Thrusteren' },
   { f: '20-postkassa', meta: 'ØKT 20 · 12 MIN · UTENDØRS', name: 'Postkassa' },
 ];
-const FEATURES = ['Seks korte økter i uka', 'Tre minuttpauser om dagen', 'Fem nivåer', 'Innebygd timer', 'Testuke hver 4. uke', 'Avslutt når du vil'];
+const FEATURES = ['Seks korte økter i uka', 'Hjemme og Gym', 'Tre minuttpauser om dagen', 'Fem nivåer med timer', 'Testuke hver 4. uke', 'Avslutt når du vil'];
 
 const pad2 = (n: number) => (n < 10 ? '0' : '') + n;
 const hhmm = (m: number) => pad2(Math.floor(m / 60) % 24) + ':' + pad2(m % 60);
@@ -85,8 +94,10 @@ export default function LandingMikro({ loggedIn }: { loggedIn: boolean }) {
 
   const sec = now ? now.getSeconds() : 0;
   const remain = now ? String(60 - sec) : '–';
+  const [gym, setGym] = useState(false);
+  const spor = gym ? 'gym' : 'hjemme';
   const start = STARTS[st].m;
-  const startHref = `/start?plan=${annual ? 'aar' : 'maaned'}`;
+  const startHref = `/start?plan=${annual ? 'aar' : 'maaned'}&spor=${spor}`;
 
   async function sendLead(e: React.FormEvent) {
     e.preventDefault();
@@ -124,7 +135,7 @@ export default function LandingMikro({ loggedIn }: { loggedIn: boolean }) {
       {/* HERO */}
       <section className="dark wrap hero">
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div className="eyebrow">Mikrotrening på norsk · kroppsvekt og en sekk</div>
+          <div className="eyebrow">Mikrotrening på norsk · hjemme eller gym</div>
           <h1>Trening<br />som holder<br />tiden.</h1>
           <div className="rot">
             <span>10 minutter</span>
@@ -159,6 +170,10 @@ export default function LandingMikro({ loggedIn }: { loggedIn: boolean }) {
             <div className="opts">{STARTS.map((o, i) => <button key={o.l} type="button" className="pill" aria-pressed={i === st} onClick={() => setSt(i)}>{o.l}</button>)}</div>
           </div>
           <div>
+            <div className="label" style={{ marginBottom: 8 }}>Utstyr</div>
+            <div className="opts">{['Kroppsvekt og en sekk', 'Fullt gym'].map((l, i) => <button key={l} type="button" className="pill" aria-pressed={gym === !!i} onClick={() => setGym(!!i)}>{l}</button>)}</div>
+          </div>
+          <div>
             <div className="label" style={{ marginBottom: 8 }}>Nivå</div>
             <div className="opts lv">{LVLS.map((l, i) => <button key={l} type="button" className="pill" aria-pressed={i === lvl} onClick={() => setLvl(i)}><span>{l}</span><Dots n={i + 1} /></button>)}</div>
           </div>
@@ -169,8 +184,8 @@ export default function LandingMikro({ loggedIn }: { loggedIn: boolean }) {
           </div>
           <div className="first">
             <div>
-              <div className="mono" style={{ fontSize: 12, letterSpacing: '.14em', fontWeight: 700, color: 'var(--sig)' }}>FØRSTE MINUTT I BURPEE-STIGEN</div>
-              <div className="cond" style={{ fontSize: 42, lineHeight: 1, marginTop: 6 }}>{FIRST[lvl]} <span style={{ color: 'var(--dim)' }}>burpee{FIRST[lvl].startsWith('1') ? '' : 's'}</span></div>
+              <div className="mono" style={{ fontSize: 12, letterSpacing: '.14em', fontWeight: 700, color: 'var(--sig)' }}>FØRSTE MINUTT I {FIRST[spor].t}</div>
+              <div className="cond" style={{ fontSize: 42, lineHeight: 1, marginTop: 6 }}>{FIRST[spor].v[lvl]} <span style={{ color: 'var(--dim)' }}>{!gym && !lvl ? 'burpee' : FIRST[spor].mv}</span></div>
             </div>
             <div className="mono" style={{ fontSize: 13, color: 'var(--dim)', textAlign: 'right', lineHeight: 1.5, whiteSpace: 'nowrap' }}>13 MIN<br />TOTALT</div>
           </div>
@@ -195,12 +210,12 @@ export default function LandingMikro({ loggedIn }: { loggedIn: boolean }) {
 
       {/* SLIK */}
       <section id="slik" className="wrap section bt">
-        <div className="rv"><div className="eyebrow">Slik funker det</div><h2 className="h2">Tre steg. Ingen reisevei.</h2></div>
+        <div className="rv"><div className="eyebrow">Slik funker det</div><h2 className="h2">Tre steg. Ti minutter.</h2></div>
         <div className="grid3">
           <div className="card lift rv step">
             <div className="mono" style={{ fontSize: 16, fontWeight: 800, color: 'var(--sig-text)' }}>01</div>
             <div className="cond">Start klokka</div>
-            <p>Velg nivå og trykk start. Timeren ligger i økta og viser hva du skal gjøre hvert minutt. Etter 10 minutter er du ferdig.</p>
+            <p>Velg hjemme eller gym, og et nivå. Trykk start. Timeren ligger i økta og viser hva du skal gjøre hvert minutt. Etter 10 minutter er du ferdig.</p>
             <div className="foot mono" style={{ display: 'inline-flex', alignSelf: 'flex-start', alignItems: 'center', gap: 14, background: INK, color: BONE, borderRadius: 12, padding: '12px 16px', fontSize: 15, fontWeight: 700 }}><span style={{ color: 'var(--sig)' }}>MIN 6</span><span>10 SEKK-ROING</span><span style={{ color: 'var(--dim)' }}>0:42</span></div>
           </div>
           <div className="card lift rv step">
@@ -212,7 +227,7 @@ export default function LandingMikro({ loggedIn }: { loggedIn: boolean }) {
           <div className="card lift rv step">
             <div className="mono" style={{ fontSize: 16, fontWeight: 800, color: 'var(--sig-text)' }}>03</div>
             <div className="cond">Test deg hver 4. uke</div>
-            <p>Knebøy, push-ups og burpees. Hver fjerde uke tar du de samme testene på samme nivå, og ser om tallet har gått opp.</p>
+            <p>Hver fjerde uke tar du de samme testene på samme nivå, og ser om tallet har gått opp.</p>
             <div className="foot" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}><span className="mono" style={{ fontSize: 12, fontWeight: 700, width: 58 }}>UKE 53</span><span style={{ height: 12, width: '63%', maxWidth: 205, background: 'var(--line2)', display: 'block' }} /></div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}><span className="mono" style={{ fontSize: 12, fontWeight: 700, width: 58 }}>UKE 3</span><span style={{ height: 12, width: '80%', maxWidth: 260, background: 'var(--sig)', display: 'block' }} /></div>
@@ -245,16 +260,17 @@ export default function LandingMikro({ loggedIn }: { loggedIn: boolean }) {
         <div className="rv">
           <div className="eyebrow">Nivåer</div>
           <h2 className="h2">Én økt.<br />Fem nivåer.</h2>
-          <p className="lead" style={{ margin: '24px 0 0', maxWidth: 520 }}>Alle får samme økt. Tallene tilpasses deg. Grunnmur bruker stol og benk som støtte. Nivå 4 har tyngre sekk og hopp.</p>
+          <p className="lead" style={{ margin: '24px 0 0', maxWidth: 520 }}>Alle får samme økt. Tallene tilpasses deg. Grunnmur er for deg som starter nå. Nivå 4 er for de sprekeste.</p>
+          <div className="seg" role="group" aria-label="Versjon" style={{ marginTop: 28, maxWidth: 320 }}>{SPOR.map((l, i) => <button key={l} type="button" aria-pressed={gym === !!i} onClick={() => setGym(!!i)}>{l}</button>)}</div>
           <div className="lvl-pills">{LVLS.map((l, i) => <button key={l} type="button" className="pill" aria-pressed={i === ex} onClick={() => setEx(i)}><span>{l}</span><Dots n={i + 1} /></button>)}</div>
           <p style={{ margin: '24px 0 0', fontSize: 16, color: 'var(--muted2)' }}>Rekker du ikke minuttet to ganger på rad: gå ned ett nivå.</p>
         </div>
         <div className="rv dark excard">
-          <div className="eyebrow">Mandag · Startuka</div>
-          <div className="cond" style={{ fontSize: 'clamp(34px, 3.5vw, 50px)', marginTop: 8, lineHeight: 1 }}>Knebøytesten</div>
+          <div className="eyebrow">{SPOR[gym ? 1 : 0]} · mandag · Startuka</div>
+          <div className="cond" style={{ fontSize: 'clamp(34px, 3.5vw, 50px)', marginTop: 8, lineHeight: 1 }}>{EX[spor].name}</div>
           <div className="mono" style={{ fontSize: 14, color: 'var(--dim)', marginTop: 8 }}>10 MINUTTER · {LVLS[ex].toUpperCase()}</div>
           <div style={{ marginTop: 20 }}>
-            {EX.map(r => (
+            {EX[spor].rows.map(r => (
               <div key={r.mv} className="exrow">
                 <span className="mono" style={{ fontSize: 14, fontWeight: 700, color: 'var(--sig)' }}>{r.m}</span>
                 <span style={{ fontSize: 20, fontWeight: 600 }}>{r.mv}</span>
@@ -271,11 +287,11 @@ export default function LandingMikro({ loggedIn }: { loggedIn: boolean }) {
         <div className="tracks">
           <div className="lift rv dark trackcard">
             <div className="top"><div className="cond">Økta</div><div className="cond" style={{ color: 'var(--sig)' }}>10 min</div></div>
-            <ul>{['Kroppsvekt og en sekk', 'Oppstart ligger inne i de ti minuttene', 'Ett tall å slå per økt', 'Tre økter i uka er kjernen, tre er valgfrie'].map(x => <li key={x}><span className="sq" />{x}</li>)}</ul>
+            <ul>{['Hjemme: kroppsvekt og en sekk', 'Gym: stang, romaskin og wallballs', 'Oppstart ligger inne i de ti minuttene', 'Ett tall å slå per økt', 'Tre økter i uka er kjernen, tre er valgfrie'].map(x => <li key={x}><span className="sq" />{x}</li>)}</ul>
           </div>
           <div className="lift rv trackcard" style={{ background: 'var(--sig)' }}>
             <div className="top"><div className="cond">Pausene</div><div className="cond">3 × 1 min</div></div>
-            <ul style={{ fontWeight: 500 }}>{['Spredt utover dagen', 'Ingen skift av klær', 'Nye øvelser gjennom uka', 'Hukes av i programmet'].map(x => <li key={x}><span className="sq" style={{ background: INK }} />{x}</li>)}</ul>
+            <ul style={{ fontWeight: 500 }}>{['Spredt utover dagen', 'Uten utstyr, uansett versjon', 'Nye øvelser gjennom uka', 'Hukes av i programmet'].map(x => <li key={x}><span className="sq" style={{ background: INK }} />{x}</li>)}</ul>
           </div>
         </div>
         <div className="rv" style={{ marginTop: 36, maxWidth: 820 }}>

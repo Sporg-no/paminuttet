@@ -21,9 +21,7 @@ export type Day = {
   ref?: { abs: number; day: number };
 };
 export type Track = 'gym' | 'hjemme';
-/** Uke 1–12 har to spor (gym og home). Fra uke 13 er programmet mikrotrening med ett spor (days). */
-export type Week = { n: number; title: string; intro: string; gym?: Day[]; home?: Day[]; days?: Day[] };
-export const isMicro = (w: Week) => !!w.days;
-export const daysOf = (w: Week, track: Track): Day[] => w.days ?? (track === 'gym' ? w.gym : w.home) ?? [];
-/** Mikrotrening lagres som sporet «hjemme» i databasen, så resultatene kan sammenlignes med de gamle hjemme-testene. */
-export const trackOf = (w: Week, track: Track): Track => (w.days ? 'hjemme' : track);
+/** Alle uker har to spor. Fra uke 13 er øktene mikrotrening (micro): 10 minutter, én klokke og minuttpauser. */
+export type Week = { n: number; title: string; intro: string; micro?: boolean; gym: Day[]; home: Day[] };
+export const isMicro = (w: Week) => !!w.micro;
+export const daysOf = (w: Week, track: Track): Day[] => (track === 'gym' ? w.gym : w.home);

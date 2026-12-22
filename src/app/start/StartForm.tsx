@@ -7,8 +7,8 @@ import { emailTypo } from '@/lib/emailTypo';
 const MONTHS = ['jan.', 'feb.', 'mars', 'apr.', 'mai', 'juni', 'juli', 'aug.', 'sep.', 'okt.', 'nov.', 'des.'];
 const fmt = (d: Date) => `${d.getDate()}. ${MONTHS[d.getMonth()]}`;
 
-export default function StartForm({ initialPlan, initialTrack, initialEmail, lockedEmail, micro }: {
-  initialPlan: 'maaned' | 'aar'; initialTrack: 'gym' | 'hjemme'; initialEmail: string; lockedEmail: boolean; micro: boolean;
+export default function StartForm({ initialPlan, initialTrack, initialEmail, lockedEmail }: {
+  initialPlan: 'maaned' | 'aar'; initialTrack: 'gym' | 'hjemme'; initialEmail: string; lockedEmail: boolean;
 }) {
   const [plan, setPlan] = useState(initialPlan);
   const [track, setTrack] = useState(initialTrack);
@@ -36,7 +36,7 @@ export default function StartForm({ initialPlan, initialTrack, initialEmail, loc
         body: JSON.stringify({ plan, track, email: email.trim().toLowerCase(), consent: true }),
       });
       const j = await r.json();
-      if (r.ok && j.url) { trackEvent('Kasse startet', { plan, spor: micro ? 'mikro' : track }); window.location.href = j.url; return; }
+      if (r.ok && j.url) { trackEvent('Kasse startet', { plan, spor: track }); window.location.href = j.url; return; }
       if (j.noTrial) setTrial(false);
       setErr({ msg: j.error || 'Noe gikk galt. Prøv igjen.', login: j.login });
     } catch { setErr({ msg: 'Fikk ikke kontakt med serveren. Prøv igjen.' }); }
@@ -62,13 +62,13 @@ export default function StartForm({ initialPlan, initialTrack, initialEmail, loc
             <div style={{ fontSize: 15, color: 'var(--muted2)', marginTop: 6 }}>Tilsvarer 166 kr/mnd</div>
           </button>
         </div>
-        {!micro && <div>
+        <div>
           <div className="label" style={{ marginBottom: 8 }}>Spor · du kan bytte når du vil</div>
           <div className="seg" role="group" aria-label="Spor" style={{ maxWidth: 420 }}>
             <button type="button" aria-pressed={track === 'gym'} onClick={() => setTrack('gym')}>Gym</button>
             <button type="button" aria-pressed={track === 'hjemme'} onClick={() => setTrack('hjemme')}>Hjemme</button>
           </div>
-        </div>}
+        </div>
         <div className="field" style={{ maxWidth: 520 }}>
           <label htmlFor="ckmail" className="label">E-post · brukes til innlogging</label>
           <input id="ckmail" className="input" type="email" autoComplete="email" required placeholder="navn@epost.no" value={email} readOnly={lockedEmail} onChange={e => setEmail(e.target.value)} />
@@ -91,9 +91,7 @@ export default function StartForm({ initialPlan, initialTrack, initialEmail, loc
         <div className="eyebrow">Oppsummering</div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <div className="sumrow"><span>Plan</span><span>{annual ? 'Årlig' : 'Månedlig'}</span></div>
-          {micro
-            ? <div className="sumrow"><span>Økt</span><span>10 min om dagen</span></div>
-            : <div className="sumrow"><span>Spor</span><span>{track === 'gym' ? 'Gym' : 'Hjemme'}</span></div>}
+          <div className="sumrow"><span>Spor</span><span>{track === 'gym' ? 'Gym' : 'Hjemme'}</span></div>
           <div className="sumrow"><span>Nivå</span><span>Velg selv i hver økt</span></div>
         </div>
         <div style={{ borderTop: '1px solid #333', paddingTop: 20, display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>

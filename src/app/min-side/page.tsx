@@ -9,7 +9,7 @@ import SetPassword from '@/components/SetPassword';
 import VervLenke from '@/components/VervLenke';
 import { supabaseAdmin } from '@/lib/supabase/admin';
 import { siteUrl } from '@/lib/env';
-import { WEEKS, calendarWeekForAbs, daysOf, isMicro, microLive } from '@/lib/program';
+import { WEEKS, calendarWeekForAbs, daysOf } from '@/lib/program';
 import { LIFTS, e1rm } from '@/lib/strength';
 
 export const metadata: Metadata = { title: 'Min side' };
@@ -33,7 +33,7 @@ export default async function Page() {
   const logg = (res ?? []).map(r => {
     const w = WEEKS[(r.week_abs - 1) % WEEKS.length];
     const day = (w ? daysOf(w, r.track === 'gym' ? 'gym' : 'hjemme') : [])[r.day_idx];
-    return { uke: calendarWeekForAbs(r.week_abs), dag: day?.short ?? '', navn: day?.name ?? '', spor: w && isMicro(w) ? '' : r.track === 'gym' ? 'Gym' : 'Hjemme', score: r.score as string, note: (r.note as string | null) ?? '' };
+    return { uke: calendarWeekForAbs(r.week_abs), dag: day?.short ?? '', navn: day?.name ?? '', spor: r.track === 'gym' ? 'Gym' : 'Hjemme', score: r.score as string, note: (r.note as string | null) ?? '' };
   });
 
   let status = 'Ingen aktivt medlemskap';
@@ -87,7 +87,7 @@ export default async function Page() {
         <div className="card">
           <div className="label">Konto</div>
           <div style={{ fontSize: 17 }}><span style={{ color: 'var(--muted2)' }}>E-post: </span><b>{user.email}</b></div>
-          {!microLive() && <div style={{ fontSize: 17 }}><span style={{ color: 'var(--muted2)' }}>Spor: </span><b>{sub?.track === 'gym' ? 'Gym' : 'Hjemme'}</b> <span style={{ color: 'var(--muted2)', fontSize: 15 }}>(bytt direkte i programmet)</span></div>}
+          <div style={{ fontSize: 17 }}><span style={{ color: 'var(--muted2)' }}>Spor: </span><b>{sub?.track === 'gym' ? 'Gym' : 'Hjemme'}</b> <span style={{ color: 'var(--muted2)', fontSize: 15 }}>(bytt direkte i programmet)</span></div>
           <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: 'var(--muted2)' }}>Du logger inn med Google eller e-post og passord, og forblir innlogget på enheten. Vil du bytte e-post eller slette kontoen, send en e-post til <a href={`mailto:${CONTACT}`}>{CONTACT}</a>.</p>
           <div className="label" style={{ marginTop: 8 }}>{user.user_metadata?.has_password ? 'Bytt passord' : 'Lag passord'}</div>
           <SetPassword label={user.user_metadata?.has_password ? 'Lagre nytt passord' : 'Lag passord'} />
@@ -109,7 +109,7 @@ export default async function Page() {
                 {logg.map((r, i) => (
                   <div key={i} className="resrow">
                     <span className="mono">UKE {r.uke} · {r.dag.toUpperCase()}</span>
-                    <span>{r.navn} {r.spor && <span style={{ color: 'var(--muted2)' }}>· {r.spor}</span>}</span>
+                    <span>{r.navn} <span style={{ color: 'var(--muted2)' }}>· {r.spor}</span></span>
                     <b>{r.score}</b>
                     {r.note && <span className="resnote">{r.note}</span>}
                   </div>

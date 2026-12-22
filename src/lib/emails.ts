@@ -32,7 +32,7 @@ export function welcomeEmail(o: { trialEnd: Date | null; price: string }) {
   ];
   const list = [
     ...(microLive()
-      ? ['Velg nivå. Rekker du ikke minuttet to ganger på rad, går du ned ett.', 'Trykk Start klokka og følg raden som lyser. Økta er ferdig på 10 minutter, oppstart inkludert.', 'Ta de tre minuttpausene når det passer, og huk dem av.']
+      ? ['Velg Gym eller Hjemme, og et nivå. Rekker du ikke minuttet to ganger på rad, går du ned ett.', 'Trykk Start klokka og følg raden som lyser. Økta er ferdig på 10 minutter, oppstart inkludert.', 'Ta de tre minuttpausene når det passer, og huk dem av.']
       : ['Velg Gym eller Hjemme øverst i programmet. Du kan bytte når du vil.', 'Velg nivået som gir deg 15–20 sekunder hvile hvert minutt.', 'Trykk Start klokka og følg raden som lyser.']),
     'Ny uke kommer hver søndag kveld.',
   ];
@@ -94,7 +94,7 @@ export function leadNurtureEmail(step: 1 | 2, o: { unsubUrl: string; promo: stri
     const paragraphs = [
       'Hei! Erlend her, jeg lager PÅ MINUTTET. Du lastet ned PDF-en med 20 EMOM-er for noen dager siden.',
       'Har du testet en av øktene? Svar gjerne på denne e-posten og si hvilken. Jeg leser alle svar selv.',
-      `Vil du slippe å velge økt selv, ligger det nye økter klare hver uke i medlemskapet. ${microLive() ? '10 minutter, kroppsvekt og en sekk' : 'Gym eller hjemme'}, fem nivåer, og en timer som teller minuttene for deg. De første 7 dagene er gratis, og du avslutter når du vil.`,
+      `Vil du slippe å velge økt selv, ligger det nye økter klare hver uke i medlemskapet. ${microLive() ? '10 minutter, hjemme eller gym' : 'Gym eller hjemme'}, fem nivåer, og en timer som teller minuttene for deg. De første 7 dagene er gratis, og du avslutter når du vil.`,
       `Vil du kjenne på det først? Dagens økt fra programmet, med timer, ligger åpent her: ${site}/dagens-okt`,
       ...(o.promo ? [o.promo] : []),
     ];
@@ -111,7 +111,7 @@ export function leadNurtureEmail(step: 1 | 2, o: { unsubUrl: string; promo: stri
     'Fem nivåer, fra Grunnmur for nybegynnere til nivå 4 for de sprekeste.',
     'Trykk på en øvelse for forklaring og video.',
     'Timeren ligger i økta. Du følger raden som lyser.',
-    micro ? 'Du trenger gulv, en stol og en ryggsekk.' : 'Hjemme-sporet trenger bare gulv, en stol og et bord.',
+    micro ? 'Hjemme trenger du gulv, en stol og en ryggsekk. Har du tilgang på gym, velger du Gym.' : 'Hjemme-sporet trenger bare gulv, en stol og et bord.',
   ];
   const paragraphs = ['PDF-en har 20 økter. Medlemskapet har nye hver uke, og et opplegg som bygger seg opp uke for uke.', `Prøv dagens økt med timer, uten innlogging: ${site}/dagens-okt`];
   return {

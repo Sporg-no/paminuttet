@@ -28,7 +28,7 @@ export function timerState(C: Day['C'], col: number, e0: number): TimerState {
     out.label = out.done ? `FERDIG · ${total / 60} MINUTTER` : `MINUTT ${Math.floor(e / 60) + 1} AV ${total / 60}`;
     if (!out.done) {
       out.activeRow = seg.r;
-      const m = seg.v[col - 1].match(/^(\d+(?: s)?) (.*)$/); // tallet får signalfarge i timeren
+      const m = seg.v[col - 1].match(/^(\d+(?:\/\d+)?(?: s| kal)?) (.*)$/); // tallet får signalfarge i timeren
       out.taskVal = m ? m[1] : '';
       out.task = m ? m[2] : seg.v[col - 1];
       out.next = T.s[i + 1]?.v[col - 1];

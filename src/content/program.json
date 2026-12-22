@@ -8676,8 +8676,911 @@
   {
    "n": 13,
    "title": "Startuka",
-   "intro": "PÅ MINUTTET er nå mikrotrening: én økt på 10 minutter om dagen, pluss tre minuttpauser du tar når det passer. Alt gjøres med kroppsvekt og en sekk. Denne uka finner du utgangspunktet ditt i knebøy, push-ups og burpees, og testene kommer igjen om tre uker. Nyttårsaften og 1. januar er valgfrie og rolige. De tolv ukene med Gym og Hjemme ligger fortsatt åpne under «Tidligere uker».",
-   "days": [
+   "micro": true,
+   "intro": "PÅ MINUTTET er nå mikrotrening: én økt på 10 minutter om dagen, pluss tre minuttpauser du tar når det passer. Velg Hjemme (kroppsvekt og en sekk) eller Gym (stang, romaskin og wallballs). Du kan bytte fra dag til dag. Denne uka finner du utgangspunktet ditt, og testene kommer igjen om tre uker. Nyttårsaften og 1. januar er valgfrie og rolige. De lange øktene ligger fortsatt åpne under «Tidligere uker».",
+   "gym": [
+    {
+     "short": "Man",
+     "day": "Mandag",
+     "name": "Tunge treere",
+     "dur": "10 min",
+     "benchmark": true,
+     "C": {
+      "fmt": "4:00 opp i vekt · 6:00 EMOM",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "8 knebøy med tom stang",
+          "8 knebøy med tom stang",
+          "8 knebøy med tom stang",
+          "8 knebøy med tom stang",
+          "8 knebøy uten vekt"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "5 knebøy på 40 %",
+          "5 knebøy på 40 %",
+          "5 knebøy på 40 %",
+          "5 knebøy på 40 %",
+          "5 goblet squats (6 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "3 knebøy på 60 %",
+          "3 knebøy på 55 %",
+          "3 knebøy på 50 %",
+          "3 knebøy på 50 %",
+          "5 goblet squats (8 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "3 knebøy på 75 %",
+          "3 knebøy på 70 %",
+          "3 knebøy på 65 %",
+          "3 knebøy på 60 %",
+          "6 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "3 knebøy på 75 %",
+          "3 knebøy på 70 %",
+          "3 knebøy på 65 %",
+          "3 knebøy på 60 %",
+          "6 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "3 knebøy på 75 %",
+          "3 knebøy på 70 %",
+          "3 knebøy på 65 %",
+          "3 knebøy på 60 %",
+          "6 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "3 knebøy på 75 %",
+          "3 knebøy på 70 %",
+          "3 knebøy på 65 %",
+          "3 knebøy på 60 %",
+          "6 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "3 knebøy på 75 %",
+          "3 knebøy på 70 %",
+          "3 knebøy på 65 %",
+          "3 knebøy på 60 %",
+          "6 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "3 knebøy på 75 %",
+          "3 knebøy på 70 %",
+          "3 knebøy på 65 %",
+          "3 knebøy på 60 %",
+          "6 goblet squats (10 kg)"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "8 knebøy med tom stang",
+        "8 knebøy med tom stang",
+        "8 knebøy med tom stang",
+        "8 knebøy med tom stang",
+        "8 knebøy uten vekt"
+       ],
+       [
+        "Opp i vekt, minutt 3",
+        "5 knebøy på 40 %",
+        "5 knebøy på 40 %",
+        "5 knebøy på 40 %",
+        "5 knebøy på 40 %",
+        "5 goblet squats (6 kg)"
+       ],
+       [
+        "Opp i vekt, minutt 4",
+        "3 knebøy på 60 %",
+        "3 knebøy på 55 %",
+        "3 knebøy på 50 %",
+        "3 knebøy på 50 %",
+        "5 goblet squats (8 kg)"
+       ],
+       [
+        "Knebøy, hvert minutt 5–10",
+        "3 knebøy på 75 %",
+        "3 knebøy på 70 %",
+        "3 knebøy på 65 %",
+        "3 knebøy på 60 %",
+        "6 goblet squats (10 kg)"
+       ]
+      ],
+      "score": "Vekta på stanga. Alle 18 repsene skal være rene, så gå ned 5 kg hvis farten stopper opp. Sett sikringsarmene i stativet før du starter."
+     },
+     "ph": "F.eks. 80 kg",
+     "snacks": [
+      [
+       "Push-ups",
+       "Del opp i småsett. På knær eller mot kjøkkenbenken går fint."
+      ],
+      [
+       "Utfall bakover",
+       "Vekslende bein. Hold i en stol om du trenger støtte."
+      ],
+      [
+       "Planke",
+       "På underarmene. Kort pause er lov, klokka går videre."
+      ]
+     ]
+    },
+    {
+     "short": "Tir",
+     "day": "Tirsdag",
+     "name": "Pull-up-testen",
+     "dur": "10 min",
+     "benchmark": true,
+     "C": {
+      "fmt": "1 sett maks pull-ups · 6:00 EMOM",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "5 scap pull-ups og 10 benkpress med tom stang",
+          "5 scap pull-ups og 10 benkpress med tom stang",
+          "5 scap pull-ups og 10 benkpress med tom stang",
+          "5 scap pull-ups og 8 benkpress med tom stang",
+          "5 ring rows og 5 push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "Maks strict pull-ups",
+          "Maks strict pull-ups",
+          "Maks pull-ups med strikk",
+          "Maks ring rows",
+          "Maks ring rows, høy vinkel"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "Hvile, og legg vekt på stanga",
+          "Hvile, og legg vekt på stanga",
+          "Hvile, og legg vekt på stanga",
+          "Hvile, og legg vekt på stanga",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "6 benkpress på 65 %",
+          "6 benkpress på 60 %",
+          "6 benkpress på 55 %",
+          "6 benkpress på 50 %",
+          "8 gulvpress med manualer (6/4 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 5,
+         "v": [
+          "15 KB-sving (24/16 kg)",
+          "15 KB-sving (20/12 kg)",
+          "12 KB-sving (16/12 kg)",
+          "12 KB-sving (12/8 kg)",
+          "10 KB-markløft (12/8 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "6 benkpress på 65 %",
+          "6 benkpress på 60 %",
+          "6 benkpress på 55 %",
+          "6 benkpress på 50 %",
+          "8 gulvpress med manualer (6/4 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 5,
+         "v": [
+          "15 KB-sving (24/16 kg)",
+          "15 KB-sving (20/12 kg)",
+          "12 KB-sving (16/12 kg)",
+          "12 KB-sving (12/8 kg)",
+          "10 KB-markløft (12/8 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "6 benkpress på 65 %",
+          "6 benkpress på 60 %",
+          "6 benkpress på 55 %",
+          "6 benkpress på 50 %",
+          "8 gulvpress med manualer (6/4 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 5,
+         "v": [
+          "15 KB-sving (24/16 kg)",
+          "15 KB-sving (20/12 kg)",
+          "12 KB-sving (16/12 kg)",
+          "12 KB-sving (12/8 kg)",
+          "10 KB-markløft (12/8 kg)"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "5 scap pull-ups og 10 benkpress med tom stang",
+        "5 scap pull-ups og 10 benkpress med tom stang",
+        "5 scap pull-ups og 10 benkpress med tom stang",
+        "5 scap pull-ups og 8 benkpress med tom stang",
+        "5 ring rows og 5 push-ups mot benk"
+       ],
+       [
+        "Test: ett sett",
+        "Maks strict pull-ups",
+        "Maks strict pull-ups",
+        "Maks pull-ups med strikk",
+        "Maks ring rows",
+        "Maks ring rows, høy vinkel"
+       ],
+       [
+        "Hvile",
+        "Hvile, og legg vekt på stanga",
+        "Hvile, og legg vekt på stanga",
+        "Hvile, og legg vekt på stanga",
+        "Hvile, og legg vekt på stanga",
+        "Hvile"
+       ],
+       [
+        "Benkpress",
+        "6 benkpress på 65 %",
+        "6 benkpress på 60 %",
+        "6 benkpress på 55 %",
+        "6 benkpress på 50 %",
+        "8 gulvpress med manualer (6/4 kg)"
+       ],
+       [
+        "Kettlebell",
+        "15 KB-sving (24/16 kg)",
+        "15 KB-sving (20/12 kg)",
+        "12 KB-sving (16/12 kg)",
+        "12 KB-sving (12/8 kg)",
+        "10 KB-markløft (12/8 kg)"
+       ]
+      ],
+      "score": "Antall reps i testen. Skriv hvilken variant du brukte i notatet. Trener du alene, bruk sikringsarmer eller ta manualer på benken."
+     },
+     "ph": "F.eks. 7",
+     "snacks": [
+      [
+       "Knebøy",
+       "Rolig og dypt. Tell reps hvis du vil."
+      ],
+      [
+       "Seteløft",
+       "Ligg på ryggen. Klem 1 sekund på toppen."
+      ],
+      [
+       "Planke",
+       "På underarmene. Kort pause er lov, klokka går videre."
+      ]
+     ]
+    },
+    {
+     "short": "Ons",
+     "day": "Onsdag",
+     "name": "Kaloristigen",
+     "dur": "10 min",
+     "benchmark": true,
+     "C": {
+      "fmt": "10:00 EMOM · én kalori mer hvert minutt",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "8 kalorier",
+          "6 kalorier",
+          "4 kalorier",
+          "3 kalorier",
+          "2 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "9 kalorier",
+          "7 kalorier",
+          "5 kalorier",
+          "4 kalorier",
+          "3 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "10 kalorier",
+          "8 kalorier",
+          "6 kalorier",
+          "5 kalorier",
+          "4 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "11 kalorier",
+          "9 kalorier",
+          "7 kalorier",
+          "6 kalorier",
+          "5 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "12 kalorier",
+          "10 kalorier",
+          "8 kalorier",
+          "7 kalorier",
+          "6 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "13 kalorier",
+          "11 kalorier",
+          "9 kalorier",
+          "8 kalorier",
+          "7 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "14 kalorier",
+          "12 kalorier",
+          "10 kalorier",
+          "9 kalorier",
+          "8 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "15 kalorier",
+          "13 kalorier",
+          "11 kalorier",
+          "10 kalorier",
+          "9 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "16 kalorier",
+          "14 kalorier",
+          "12 kalorier",
+          "11 kalorier",
+          "10 kalorier"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "17 kalorier",
+          "15 kalorier",
+          "13 kalorier",
+          "12 kalorier",
+          "11 kalorier"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Ro, ski eller BikeErg",
+        "8 → 17 kal",
+        "6 → 15 kal",
+        "4 → 13 kal",
+        "3 → 12 kal",
+        "2 → 11 kal"
+       ],
+       [
+        "Resten av minuttet",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile"
+       ]
+      ],
+      "score": "Fullførte minutter (maks 10). De første minuttene er oppvarming. Er du lett, gå ned ett nivå. Bruk samme maskin når testen kommer igjen."
+     },
+     "ph": "F.eks. 8",
+     "snacks": [
+      [
+       "Knebøy",
+       "Rolig og dypt. Tell reps hvis du vil."
+      ],
+      [
+       "Utfall bakover",
+       "Vekslende bein. Hold i en stol om du trenger støtte."
+      ],
+      [
+       "Planke",
+       "På underarmene. Kort pause er lov, klokka går videre."
+      ]
+     ]
+    },
+    {
+     "short": "Tor",
+     "day": "Torsdag",
+     "name": "Nyttårsminuttet Gym",
+     "dur": "8 min",
+     "optional": true,
+     "C": {
+      "fmt": "8:00 EMOM · 2 runder · rolig",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "45 s rolig ro",
+          "45 s rolig ro",
+          "45 s rolig ro",
+          "45 s rolig ro",
+          "45 s rolig sykkel"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "12 goblet squats (16/12 kg)",
+          "12 goblet squats (16/12 kg)",
+          "10 goblet squats (12/8 kg)",
+          "10 goblet squats (12/8 kg)",
+          "8 knebøy ned til stol"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "10 ring rows",
+          "10 ring rows",
+          "8 ring rows",
+          "8 ring rows",
+          "6 ring rows, høy vinkel"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "30 s planke",
+          "30 s planke",
+          "30 s planke",
+          "20 s planke",
+          "20 s planke på knær"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "45 s rolig ro",
+          "45 s rolig ro",
+          "45 s rolig ro",
+          "45 s rolig ro",
+          "45 s rolig sykkel"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "12 goblet squats (16/12 kg)",
+          "12 goblet squats (16/12 kg)",
+          "10 goblet squats (12/8 kg)",
+          "10 goblet squats (12/8 kg)",
+          "8 knebøy ned til stol"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "10 ring rows",
+          "10 ring rows",
+          "8 ring rows",
+          "8 ring rows",
+          "6 ring rows, høy vinkel"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "30 s planke",
+          "30 s planke",
+          "30 s planke",
+          "20 s planke",
+          "20 s planke på knær"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Ro eller sykkel",
+        "45 s rolig ro",
+        "45 s rolig ro",
+        "45 s rolig ro",
+        "45 s rolig ro",
+        "45 s rolig sykkel"
+       ],
+       [
+        "Goblet squats",
+        "12 goblet squats (16/12 kg)",
+        "12 goblet squats (16/12 kg)",
+        "10 goblet squats (12/8 kg)",
+        "10 goblet squats (12/8 kg)",
+        "8 knebøy ned til stol"
+       ],
+       [
+        "Ring rows",
+        "10 ring rows",
+        "10 ring rows",
+        "8 ring rows",
+        "8 ring rows",
+        "6 ring rows, høy vinkel"
+       ],
+       [
+        "Planke",
+        "30 s planke",
+        "30 s planke",
+        "30 s planke",
+        "20 s planke",
+        "20 s planke på knær"
+       ]
+      ],
+      "score": "Ingen score å jage. Er gymmet stengt på nyttårsaften, bytt til Hjemme øverst."
+     },
+     "ph": "Gjort",
+     "snacks": [
+      [
+       "Seteløft",
+       "Ligg på ryggen. Klem 1 sekund på toppen."
+      ],
+      [
+       "Tåhev",
+       "Stå på et trappetrinn eller gulvet. Hele veien opp og ned."
+      ],
+      [
+       "Wall sit",
+       "Ryggen mot veggen, lårene vannrett. Kort pause er lov."
+      ]
+     ]
+    },
+    {
+     "short": "Fre",
+     "day": "Fredag",
+     "name": "Første gåtur",
+     "dur": "10 min",
+     "optional": true,
+     "C": {
+      "fmt": "10:00 ut døra · rolig",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 300,
+         "r": 0,
+         "v": [
+          "Gå eller jogg ut",
+          "Gå eller jogg ut",
+          "Gå eller jogg ut",
+          "Gå eller jogg ut",
+          "Gå ut"
+         ]
+        },
+        {
+         "s": 300,
+         "r": 0,
+         "v": [
+          "Snu og gå hjem",
+          "Snu og gå hjem",
+          "Snu og gå hjem",
+          "Snu og gå hjem",
+          "Snu og gå hjem"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Tempo",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Rolig jogg eller rask gange",
+        "Rask gange",
+        "Gange"
+       ]
+      ],
+      "score": "Gå eller jogg ut i 5 minutter. Klokka piper når du skal snu. Du skal kunne snakke hele veien."
+     },
+     "ph": "Gjort",
+     "snacks": [
+      [
+       "Knebøy",
+       "Rolig og dypt. Tell reps hvis du vil."
+      ],
+      [
+       "Tåhev",
+       "Stå på et trappetrinn eller gulvet. Hele veien opp og ned."
+      ],
+      [
+       "Planke",
+       "På underarmene. Kort pause er lov, klokka går videre."
+      ]
+     ]
+    },
+    {
+     "short": "Lør",
+     "day": "Lørdag",
+     "name": "Utfordringen kort Gym",
+     "dur": "10 min",
+     "optional": true,
+     "benchmark": true,
+     "C": {
+      "fmt": "3 × AMRAP 2:00 · 1:00 hvile mellom",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "5 knebøy og 8 lette wallballs",
+          "5 knebøy og 8 lette wallballs",
+          "5 knebøy og 8 lette wallballs",
+          "5 knebøy og 8 lette wallballs",
+          "5 knebøy ned til stol og 5 lette wallballs"
+         ]
+        },
+        {
+         "s": 120,
+         "r": 2,
+         "v": [
+          "12/10 kal ro, så maks wallballs (9/6 kg)",
+          "10/8 kal ro, så maks wallballs (9/6 kg)",
+          "8/7 kal ro, så maks wallballs (6/4 kg)",
+          "7/5 kal ro, så maks wallballs (6/4 kg)",
+          "5/4 kal ro, så maks wallballs (4/3 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 120,
+         "r": 2,
+         "v": [
+          "12/10 kal ro, så maks wallballs (9/6 kg)",
+          "10/8 kal ro, så maks wallballs (9/6 kg)",
+          "8/7 kal ro, så maks wallballs (6/4 kg)",
+          "7/5 kal ro, så maks wallballs (6/4 kg)",
+          "5/4 kal ro, så maks wallballs (4/3 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 120,
+         "r": 2,
+         "v": [
+          "12/10 kal ro, så maks wallballs (9/6 kg)",
+          "10/8 kal ro, så maks wallballs (9/6 kg)",
+          "8/7 kal ro, så maks wallballs (6/4 kg)",
+          "7/5 kal ro, så maks wallballs (6/4 kg)",
+          "5/4 kal ro, så maks wallballs (4/3 kg)"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "5 knebøy og 8 lette wallballs",
+        "5 knebøy og 8 lette wallballs",
+        "5 knebøy og 8 lette wallballs",
+        "5 knebøy og 8 lette wallballs",
+        "5 knebøy ned til stol og 5 lette wallballs"
+       ],
+       [
+        "Først i hver runde",
+        "12/10 kal ro",
+        "10/8 kal ro",
+        "8/7 kal ro",
+        "7/5 kal ro",
+        "5/4 kal ro"
+       ],
+       [
+        "Resten av de 2 minuttene",
+        "Maks wallballs (9/6 kg)",
+        "Maks wallballs (9/6 kg)",
+        "Maks wallballs (6/4 kg)",
+        "Maks wallballs (6/4 kg)",
+        "Maks wallballs (4/3 kg)"
+       ],
+       [
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile"
+       ]
+      ],
+      "score": "Wallballs totalt i de tre rundene. Kaloriene teller ikke."
+     },
+     "ph": "F.eks. 60",
+     "snacks": [
+      [
+       "Push-ups",
+       "Del opp i småsett. På knær eller mot kjøkkenbenken går fint."
+      ],
+      [
+       "Seteløft",
+       "Ligg på ryggen. Klem 1 sekund på toppen."
+      ],
+      [
+       "Wall sit",
+       "Ryggen mot veggen, lårene vannrett. Kort pause er lov."
+      ]
+     ]
+    }
+   ],
+   "home": [
     {
      "short": "Man",
      "day": "Mandag",

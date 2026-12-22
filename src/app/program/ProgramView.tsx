@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { daysOf, isMicro, trackOf, type Week } from '@/lib/week';
+import { daysOf, isMicro, type Week } from '@/lib/week';
 import { timerState, mmss, pad2, segEdge } from '@/lib/timer';
 import { Dial } from '@/components/Dial';
 import SetPassword from '@/components/SetPassword';
@@ -125,7 +125,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
     const n = Date.now();
     if (running) { setRunning(false); setAcc(a => a + (n - t0)); setNow(n); }
     else if (ts.done) { lastE.current = -1; setAcc(0); setT0(n); setNow(n); setRunning(true); }
-    else { setT0(n); setNow(n); setRunning(true); if (demo && eRaw === 0) trackEvent('Dagens økt startet', { spor: micro ? 'mikro' : track }); }
+    else { setT0(n); setNow(n); setRunning(true); if (demo && eRaw === 0) trackEvent('Dagens økt startet', { spor: micro ? `mikro ${track}` : track }); }
   }
   function pickTrack(t: 'gym' | 'hjemme') {
     setTrack(t); reset();
@@ -140,7 +140,15 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
   const weekNo = labels[wk] ?? week.n;
   const weekLabel = `UKE ${weekNo} · ${week.title.toUpperCase()}`;
 
-  const rows = useMemo(() => C.rows, [C]);
+  // Gym-økter i prosent av maks: regn ut kiloene, både i tabellen og i timeren
+  const medKg = (navn: string, x: string) => {
+    if (!micro || track !== 'gym' || !/%/.test(x)) return x;
+    const l = liftOf(navn, x), rm = l ? logg.oneRm[l] : undefined;
+    return rm ? withKg(x, rm) : x;
+  };
+  const manglerMaks = micro && track === 'gym' && C.rows.some(r => { const l = /%/.test(r[col]) ? liftOf(r[0], r[col]) : null; return l && !logg.oneRm[l]; });
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const rows = useMemo(() => C.rows.map(r => r.map((x, i) => (i ? medKg(r[0], x) : x))), [C, logg.oneRm, track]);
 
   return (
     <div className="wrap prog">
@@ -156,10 +164,10 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
             )}
           </div>
         )}
-        {!micro && <div className="seg" role="group" aria-label="Spor">
+        <div className="seg" role="group" aria-label="Spor">
           <button type="button" aria-pressed={track === 'gym'} onClick={() => pickTrack('gym')}>Gym</button>
           <button type="button" aria-pressed={track === 'hjemme'} onClick={() => pickTrack('hjemme')}>Hjemme</button>
-        </div>}
+        </div>
         {!demo && <><div className="label" style={{ marginTop: 12 }}>Dag</div>
         <div className="days">
           {list.map((x, i) => (
@@ -182,12 +190,12 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
         {lvl === 4 && (
           <p className="hint" style={{ margin: '4px 0 0', fontSize: 13, lineHeight: 1.5, color: 'var(--muted2)' }}>
             <b>For lett? Nivå 4+:</b>{' '}
-            {micro ? 'tyngre sekk, hoppvarianten av knebøy og utfall, og 10 % flere reps.' : track === 'gym'
+            {micro ? (track === 'gym' ? '5 % tyngre stang, tyngre ball og start stigen 2 kalorier høyere.' : 'tyngre sekk, hoppvarianten av knebøy og utfall, og 10 % flere reps.') : track === 'gym'
               ? 'konkurransevekter (wallball 14/9 kg, KB 32/24 kg, DB 30/22,5 kg, stang +10 %) og vanskeligste gymnastikk: chest-to-bar i stedet for pull-ups, bar muscle-ups i stedet for C2B, HSPU i stedet for pike push-ups.'
               : 'vektvest 10/6 kg, hoppvarianten av hver øvelse og 10 % flere reps.'}
           </p>
         )}
-        {!demo && !micro && track === 'gym' && <MaksPanel prs={logg.prs} oneRm={logg.oneRm} onSave={logg.savePr} />}
+        {!demo && track === 'gym' && <MaksPanel prs={logg.prs} oneRm={logg.oneRm} onSave={logg.savePr} />}
         {!demo && <p className="hint" style={{ margin: '4px 0 0', fontSize: 13, lineHeight: 1.5, color: 'var(--muted2)' }}>{note}</p>}
       </aside>
 
@@ -258,7 +266,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
         )}
 
         <div className="fade" key={`${wk}-${track}-${day}`}>
-          <div className="eyebrow">{d.day}{micro ? ` · ${d.dur}` : ` · ${track === 'gym' ? 'Gym' : 'Hjemme'}`} · uke {weekNo}{d.optional ? ' · valgfri' : ''}{d.benchmark ? ' · test' : ''}</div>
+          <div className="eyebrow">{d.day} · {track === 'gym' ? 'Gym' : 'Hjemme'}{micro ? ` · ${d.dur}` : ''} · uke {weekNo}{d.optional ? ' · valgfri' : ''}{d.benchmark ? ' · test' : ''}</div>
           <h1>{d.name}</h1>
           {day === 0 && !demo && <p style={{ margin: '10px 0 0', fontSize: 16, color: 'var(--body)' }}>{week.intro}</p>}
           {/gjentak/i.test(d.name) && wk >= 3 && (
@@ -276,8 +284,8 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
           <div style={{ minWidth: 0 }} aria-live="polite" aria-atomic="true">
             <div className="eyebrow">{started ? ts.label : `KLAR · ${C.fmt.toUpperCase()}`}</div>
             <div className="tbig">{started ? ts.big : idle}</div>
-            <div className="ttask">{started ? <><span style={{ color: 'var(--sig)' }}>{ts.taskVal}</span> {ts.task}</> : 'Trykk start når du er klar'}</div>
-            {micro && ts.next && started && <div className="tnext">Neste: {ts.next}</div>}
+            <div className="ttask">{started ? <><span style={{ color: 'var(--sig)' }}>{ts.taskVal}</span> {medKg('', ts.task)}</> : 'Trykk start når du er klar'}</div>
+            {micro && ts.next && started && <div className="tnext">Neste: {medKg('', ts.next)}</div>}
             <div className="progress" aria-hidden><div style={{ width: `${progress}%` }} /></div>
           </div>
           <div className="tbtns">
@@ -328,6 +336,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
               <div key={ri} className={`ci${started && !ts.done && ri === ts.activeRow ? ' active' : ''}`}><span>{T(r[0])}</span><b>{T(r[col])}</b></div>
             ))}
           </div>
+          {manglerMaks && <p style={{ margin: '12px 0 0', fontSize: 14, lineHeight: 1.5, color: 'var(--muted2)' }}>{demo ? 'Prosenten er av det tyngste du løfter én gang. Vet du ikke det, velg en vekt du klarer 10 ganger.' : 'Legg inn maks under «Dine maks», så regnes vektene ut. Har du ingen maks, velg en vekt du klarer 10 ganger.'}</p>}
           <div style={{ marginTop: 12, display: 'flex', gap: 12, fontSize: 15, lineHeight: 1.5 }}><span className="eyebrow" style={{ paddingTop: 2 }}>Score</span><span>{C.score}</span></div>
         </div>
 
@@ -342,7 +351,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
           </div>
         ) : (() => {
           const abs = absList[wk];
-          const tr = trackOf(week, track);
+          const tr = track;
           const di = Math.min(day, list.length - 1);
           const prevIdx = /gjentak/i.test(d.name) && wk >= 3 ? wk - 3 : -1;
           const ref = d.ref ? absList.indexOf(d.ref.abs) : -1; // eldre økt med samme test
