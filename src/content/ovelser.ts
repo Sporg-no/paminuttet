@@ -103,6 +103,7 @@ export const OVELSER: Ovelse[] = [
 
   // Kettlebell, manualer, stang
   { navn: ['amerikansk', 'russisk', 'kb-sving'], tittel: 'Kettlebell-sving', slik: 'Kettlebellen mellom beina, rett rygg. Kast hoftene fram så kettlebellen svinger opp. Russisk: til skulderhøyde. Amerikansk: helt over hodet.', tips: 'Kraften kommer fra hoftene, armene er bare tau.', video: 'kettlebell swing form' },
+  { navn: ['sekk-roing'], tittel: 'Sekk-roing', slik: 'Fyll en ryggsekk med bøker eller vannflasker. Hold i toppen og bunnen av sekken, fell overkroppen fram med rett rygg, og dra sekken inn mot navlen. Senk den rolig.', tips: '1 liter vann veier 1 kg.', lettere: 'Lettere sekk, eller støtt pannen mot en stolrygg.', video: 'backpack bent over row' },
   { navn: ['wallballs'], tittel: 'Wallballs', slik: 'Hold ballen foran brystet, knebøy ned, og kast ballen opp mot målet på veggen når du reiser deg. Ta imot og gå rett ned i neste.', video: 'wall ball form' },
   { navn: ['thrusters'], tittel: 'Thrusters', slik: 'Frontknebøy rett over i skulderpress i én bevegelse. Vekten på skuldrene, knebøy ned, og press over hodet på vei opp.', video: 'thruster form' },
   { navn: ['db snatch'], tittel: 'Manual-snatch', slik: 'Manualen mellom føttene. Løft eksplosivt med beina, trekk manualen tett inntil kroppen og stikk armen rett opp over hodet. Bytt hånd hver rep.', video: 'dumbbell snatch form' },

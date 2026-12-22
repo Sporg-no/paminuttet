@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Brand } from '@/components/Brand';
 import { DarkFooter } from '@/components/Footer';
-import { WEEKS, schedule, calendarWeekForAbs } from '@/lib/program';
+import { WEEKS, schedule, calendarWeekForAbs, daysOf, isMicro } from '@/lib/program';
 import ProgramView from '../program/ProgramView';
 
 export const metadata: Metadata = {
   title: 'Dagens økt · gratis',
-  description: 'Prøv dagens EMOM-økt fra PÅ MINUTTET med timer og fem nivåer. Gym eller hjemme.',
+  description: 'Prøv dagens økt fra PÅ MINUTTET med timer og fem nivåer. Uten innlogging.',
 };
 export const dynamic = 'force-dynamic';
 
@@ -18,7 +18,9 @@ export default function Page() {
   const oslo = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Oslo' }));
   const wd = oslo.getDay(); // 0 = søndag
   const i = wd === 0 ? 0 : Math.min(5, wd - 1);
-  const one = { ...week, gym: [week.gym[i]], home: [week.home[i]] };
+  const one = isMicro(week)
+    ? { ...week, days: [daysOf(week, 'hjemme')[i]] }
+    : { ...week, gym: [daysOf(week, 'gym')[i]], home: [daysOf(week, 'hjemme')[i]] };
   return (
     <div className="page">
       <nav className="nav wrap"><Brand /><div className="nav-right"><Link href="/logg-inn" className="btn btn-line btn-sm">Logg inn</Link><Link href="/start" className="btn btn-sig btn-sm">7 dager gratis</Link></div></nav>

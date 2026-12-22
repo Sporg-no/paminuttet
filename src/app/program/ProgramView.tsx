@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Week } from '@/lib/program';
-import { timerState, mmss, pad2 } from '@/lib/timer';
+import { daysOf, isMicro, trackOf, type Week } from '@/lib/week';
+import { timerState, mmss, pad2, segEdge } from '@/lib/timer';
 import { Dial } from '@/components/Dial';
 import SetPassword from '@/components/SetPassword';
 import { ovelseTekst, OvelseArk } from '@/components/OvelseTekst';
@@ -10,11 +10,13 @@ import type { Ovelse } from '@/content/ovelser';
 import { useLogg, ResultatBoks, MaksPanel, rkey } from '@/components/Logg';
 import { liftOf, withKg } from '@/lib/strength';
 import DemoLead from '@/components/DemoLead';
+import Minuttpauser from '@/components/Minuttpauser';
 import { track as trackEvent } from '@vercel/analytics';
 
 const LVLS = ['Grunnmur', 'Nivå 1', 'Nivå 2', 'Nivå 3', 'Nivå 4'];
 const HEAD = ['Bevegelse', 'Nivå 4', 'Nivå 3', 'Nivå 2', 'Nivå 1', 'Grunnmur'];
 const BONE = 'var(--bone)';
+const BLOKK = ['Startuka', 'Mer volum', 'Tyngste uke', 'Testuka'];
 
 function load(key: string, fallback: number) {
   try { const v = localStorage.getItem(key); return v === null ? fallback : Number(v); } catch { return fallback; }
@@ -32,6 +34,8 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
   demo?: boolean; weeks: Week[]; labels: number[]; absList: number[]; cycle: CycleWeek[]; currentIdx: number; note: string; initialTrack: 'gym' | 'hjemme'; welcome: boolean; needsPassword: boolean;
 }) {
   const [showCycle, setShowCycle] = useState(false);
+  const firstMicro = weeks.findIndex(isMicro); // −1 = ingen mikrotrening ennå
+  const [showOld, setShowOld] = useState(false);
   const logg = useLogg(absList);
   const [wk, setWk] = useState(currentIdx);
   const [track, setTrack] = useState<'gym' | 'hjemme'>(initialTrack);
@@ -72,7 +76,9 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
   }, [running]);
 
   const week = weeks[wk];
-  const list = track === 'gym' ? week.gym : week.home;
+  const micro = isMicro(week);
+  const list = daysOf(week, track);
+  const shown = weeks.map((w, i) => ({ w, i })).filter(x => firstMicro < 0 || showOld || x.i >= firstMicro);
   const d = list[Math.min(day, list.length - 1)];
   const C = d.C;
   const col = 5 - lvl;
@@ -87,11 +93,12 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
     lastE.current = eRaw;
     const T = C.timer;
     let toBoundary = -1;
-    if (T.t === 'emom') toBoundary = 60 - (eRaw % 60);
+    if (T.t === 'seg') toBoundary = segEdge(T.s, eRaw).left;
+    else if (T.t === 'emom') toBoundary = 60 - (eRaw % 60);
     else if (T.t === 'every') toBoundary = T.each - (eRaw % T.each);
     else if (T.t === 'amrap') toBoundary = T.m * 60 - eRaw;
-    else if (T.cap) toBoundary = T.cap * 60 - eRaw;
-    const boundaryNow = eRaw > 0 && ((T.t === 'emom' && eRaw % 60 === 0) || (T.t === 'every' && eRaw % T.each === 0) || ts.done);
+    else if (T.t === 'up' && T.cap) toBoundary = T.cap * 60 - eRaw;
+    const boundaryNow = eRaw > 0 && ((T.t === 'seg' && segEdge(T.s, eRaw).now) || (T.t === 'emom' && eRaw % 60 === 0) || (T.t === 'every' && eRaw % T.each === 0) || ts.done);
     if (boundaryNow) beep(880, 0.45);
     else if (toBoundary >= 1 && toBoundary <= 3) beep(660, 0.12);
     if (ts.done) { setRunning(false); setAcc(ts.total * 1000); }
@@ -118,7 +125,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
     const n = Date.now();
     if (running) { setRunning(false); setAcc(a => a + (n - t0)); setNow(n); }
     else if (ts.done) { lastE.current = -1; setAcc(0); setT0(n); setNow(n); setRunning(true); }
-    else { setT0(n); setNow(n); setRunning(true); if (demo && eRaw === 0) trackEvent('Dagens økt startet', { spor: track }); }
+    else { setT0(n); setNow(n); setRunning(true); if (demo && eRaw === 0) trackEvent('Dagens økt startet', { spor: micro ? 'mikro' : track }); }
   }
   function pickTrack(t: 'gym' | 'hjemme') {
     setTrack(t); reset();
@@ -126,7 +133,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
   }
   function pickLvl(i: number) { setLvl(i); save('pm-lvl', i); }
 
-  const idle = C.timer.t === 'emom' ? '1:00' : C.timer.t === 'amrap' ? mmss(C.timer.m * 60) : C.timer.t === 'every' ? mmss(C.timer.each) : '0:00';
+  const idle = C.timer.t === 'seg' ? mmss(C.timer.s[0].s) : C.timer.t === 'emom' ? '1:00' : C.timer.t === 'amrap' ? mmss(C.timer.m * 60) : C.timer.t === 'every' ? mmss(C.timer.each) : '0:00';
   const progress = ts.total ? Math.min(100, (ts.e / ts.total) * 100) : 0;
   const runLabel = running ? 'Pause' : ts.done ? 'Start på nytt' : eRaw > 0 ? 'Fortsett' : 'Start klokka';
   const isCurrent = wk === currentIdx;
@@ -141,15 +148,18 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
         <div className="eyebrow">{weekLabel}</div>
         {weeks.length > 1 && (
           <div className="weeks" role="group" aria-label="Uke">
-            {weeks.map((w, i) => (
+            {shown.map(({ w, i }) => (
               <button key={w.n} type="button" className="pill on-card" aria-pressed={i === wk} onClick={() => { setWk(i); setDay(i === currentIdx ? todayIdx() : 0); reset(); }}>Uke {labels[i] ?? w.n}</button>
             ))}
+            {firstMicro > 0 && (
+              <button type="button" className="linkbtn" style={{ fontSize: 13 }} aria-expanded={showOld} onClick={() => { if (showOld && !micro) { setWk(currentIdx); setDay(todayIdx()); reset(); } setShowOld(!showOld); }}>{showOld ? 'Skjul tidligere uker' : 'Tidligere uker'}</button>
+            )}
           </div>
         )}
-        <div className="seg" role="group" aria-label="Spor">
+        {!micro && <div className="seg" role="group" aria-label="Spor">
           <button type="button" aria-pressed={track === 'gym'} onClick={() => pickTrack('gym')}>Gym</button>
           <button type="button" aria-pressed={track === 'hjemme'} onClick={() => pickTrack('hjemme')}>Hjemme</button>
-        </div>
+        </div>}
         {!demo && <><div className="label" style={{ marginTop: 12 }}>Dag</div>
         <div className="days">
           {list.map((x, i) => (
@@ -172,12 +182,12 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
         {lvl === 4 && (
           <p className="hint" style={{ margin: '4px 0 0', fontSize: 13, lineHeight: 1.5, color: 'var(--muted2)' }}>
             <b>For lett? Nivå 4+:</b>{' '}
-            {track === 'gym'
+            {micro ? 'tyngre sekk, hoppvarianten av knebøy og utfall, og 10 % flere reps.' : track === 'gym'
               ? 'konkurransevekter (wallball 14/9 kg, KB 32/24 kg, DB 30/22,5 kg, stang +10 %) og vanskeligste gymnastikk: chest-to-bar i stedet for pull-ups, bar muscle-ups i stedet for C2B, HSPU i stedet for pike push-ups.'
               : 'vektvest 10/6 kg, hoppvarianten av hver øvelse og 10 % flere reps.'}
           </p>
         )}
-        {!demo && track === 'gym' && <MaksPanel prs={logg.prs} oneRm={logg.oneRm} onSave={logg.savePr} />}
+        {!demo && !micro && track === 'gym' && <MaksPanel prs={logg.prs} oneRm={logg.oneRm} onSave={logg.savePr} />}
         {!demo && <p className="hint" style={{ margin: '4px 0 0', fontSize: 13, lineHeight: 1.5, color: 'var(--muted2)' }}>{note}</p>}
       </aside>
 
@@ -208,11 +218,12 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
         {!demo && (
         <section className="card cycle" aria-label="Syklusen">
           <div className="cyc-head">
-            <span className="eyebrow">Syklusen · uke {currentIdx + 1} av {cycle.length}</span>
+            <span className="eyebrow">{firstMicro >= 0 ? `Mikrotrening · uke ${currentIdx - firstMicro + 1}` : `Syklusen · uke ${currentIdx + 1} av ${cycle.length}`}</span>
             <button type="button" className="linkbtn" style={{ fontSize: 13 }} aria-expanded={showCycle} onClick={() => { const v = !showCycle; setShowCycle(v); save('pm-syklus', v ? 1 : 0); }}>{showCycle ? 'Skjul planen' : 'Vis hele planen'}</button>
           </div>
           <div className="cyc-bar">
             {cycle.map((c, i) => {
+              if (firstMicro >= 0 && i < firstMicro && !showOld) return null;
               const state = i < currentIdx ? 'done' : i === currentIdx ? 'now' : 'next';
               const open = i < weeks.length;
               return (
@@ -224,12 +235,16 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
                 </button>
               );
             })}
+            {/* Blokka er alltid fire uker: vis hva som kommer, uten innhold fra uker som ikke er sluppet */}
+            {firstMicro >= 0 && !showOld && BLOKK.slice(cycle.length - firstMicro).map((t, i) => (
+              <button key={t} type="button" className="cyc next" disabled><span className="mono">DEL {cycle.length - firstMicro + i + 1}</span><span className="cond">{t}</span></button>
+            ))}
           </div>
           {showCycle && (
             <div className="cyc-list fade">
-              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: 'var(--body)' }}>Programmet går i blokker på fire uker: grunnlag, mer volum, tyngste uke og test. I testukene tar du de samme øktene som tre uker før, så du ser fremgangen. Neste blokk starter der du endte.</p>
+              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: 'var(--body)' }}>{firstMicro >= 0 ? 'Programmet går i blokker på fire uker. Første uke setter utgangspunktet, de to neste bygger på det, og i den fjerde tar du de samme testene på nytt. Neste blokk starter der du endte.' : 'Programmet går i blokker på fire uker: grunnlag, mer volum, tyngste uke og test. I testukene tar du de samme øktene som tre uker før, så du ser fremgangen. Neste blokk starter der du endte.'}</p>
               <ol>
-                {cycle.map((c, i) => (
+                {cycle.map((c, i) => (firstMicro >= 0 && i < firstMicro && !showOld ? null :
                   <li key={i} className={i === currentIdx ? 'now' : ''}>
                     <span className="mono">UKE {c.label}{i === currentIdx ? ' · NÅ' : ''}</span>
                     <b>{c.title}</b>
@@ -243,7 +258,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
         )}
 
         <div className="fade" key={`${wk}-${track}-${day}`}>
-          <div className="eyebrow">{d.day} · {track === 'gym' ? 'Gym' : 'Hjemme'} · uke {weekNo}{d.optional ? ' · valgfri' : ''}{d.benchmark ? ' · test' : ''}</div>
+          <div className="eyebrow">{d.day}{micro ? ` · ${d.dur}` : ` · ${track === 'gym' ? 'Gym' : 'Hjemme'}`} · uke {weekNo}{d.optional ? ' · valgfri' : ''}{d.benchmark ? ' · test' : ''}</div>
           <h1>{d.name}</h1>
           {day === 0 && !demo && <p style={{ margin: '10px 0 0', fontSize: 16, color: 'var(--body)' }}>{week.intro}</p>}
           {/gjentak/i.test(d.name) && wk >= 3 && (
@@ -262,6 +277,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
             <div className="eyebrow">{started ? ts.label : `KLAR · ${C.fmt.toUpperCase()}`}</div>
             <div className="tbig">{started ? ts.big : idle}</div>
             <div className="ttask">{started ? <><span style={{ color: 'var(--sig)' }}>{ts.taskVal}</span> {ts.task}</> : 'Trykk start når du er klar'}</div>
+            {micro && ts.next && started && <div className="tnext">Neste: {ts.next}</div>}
             <div className="progress" aria-hidden><div style={{ width: `${progress}%` }} /></div>
           </div>
           <div className="tbtns">
@@ -273,7 +289,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
           </div>
         </section>
 
-        <div className="blocks">
+        {!micro && <div className="blocks">
           <div className="card block">
             <div className="eyebrow">A · Oppvarming</div>
             <ul>{(d.A ?? []).map(x => <li key={x}><span>{T(x)}</span></li>)}</ul>
@@ -289,21 +305,21 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
               <p style={{ margin: 0, fontSize: 13, color: 'var(--muted2)' }}>Legg inn maks under «Dine maks», så regnes vektene ut for deg.</p>
             )}
           </div>
-        </div>
+        </div>}
 
         <div>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 16, flexWrap: 'wrap' }}>
             <div style={{ display: 'flex', alignItems: 'baseline', gap: 16, flexWrap: 'wrap' }}>
-              <span className="eyebrow">C · Kondisjon</span>
+              <span className="eyebrow">{micro ? 'Økta' : 'C · Kondisjon'}</span>
               <span className="cond" style={{ fontSize: 30 }}>{C.fmt}</span>
             </div>
             <span className="hint" style={{ fontSize: 14, color: 'var(--muted2)' }}>Nivået ditt er uthevet. Trykk på en øvelse for forklaring og video.</span>
           </div>
-          <div className="ctable" role="table" aria-label="Kondisjonsdel per nivå">
+          <div className="ctable" role="table" aria-label="Økta per nivå">
             <div className="tr th" role="row">{HEAD.map((h, i) => <div key={h} role="columnheader" className={i === col ? 'col' : ''}>{h}</div>)}</div>
             {rows.map((r, ri) => (
               <div key={ri} role="row" className={`tr${started && !ts.done && ri === ts.activeRow ? ' active' : ''}`}>
-                {r.map((c, ci) => <div key={ci} role="cell" className={`td${ci === 0 ? ' mv' : ''}${ci === col ? ' col' : ''}`}>{T(c)}</div>)}
+                {r.map((c, ci) => <div key={ci} role="cell" className={`td${ci === 0 ? ' mv' : ''}${ci === col ? ' col' : ''}`}><span>{T(c)}</span></div>)}
               </div>
             ))}
           </div>
@@ -315,31 +331,35 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
           <div style={{ marginTop: 12, display: 'flex', gap: 12, fontSize: 15, lineHeight: 1.5 }}><span className="eyebrow" style={{ paddingTop: 2 }}>Score</span><span>{C.score}</span></div>
         </div>
 
+        {micro && demo && d.snacks && <Minuttpauser key={`d${d.day}`} snacks={d.snacks} abs={0} day={day} T={T} />}
         {demo ? (
           <div className="card demo-cta">
             <div className="eyebrow">Likte du økta?</div>
             <div className="cond" style={{ fontSize: 40, lineHeight: .95 }}>Ny økt hver dag. Ferdig planlagt.</div>
-            <div style={{ fontSize: 16, lineHeight: 1.5 }}>Medlemmer får seks økter i uka i blokker på fire uker, med testuker som viser fremgangen, resultatlogg og utregnede vekter. 199 kr i måneden, og de første 7 dagene er gratis.</div>
+            <div style={{ fontSize: 16, lineHeight: 1.5 }}>{micro ? 'Medlemmer får seks korte økter og minuttpauser hver uke, testuke hver fjerde uke og resultatlogg.' : 'Medlemmer får seks økter i uka i blokker på fire uker, med testuker som viser fremgangen, resultatlogg og utregnede vekter.'} 199 kr i måneden, og de første 7 dagene er gratis.</div>
             <a href="/start" className="btn btn-sig" style={{ alignSelf: 'flex-start' }}>Start 7 dager gratis</a>
             <DemoLead />
           </div>
         ) : (() => {
           const abs = absList[wk];
-          const tr = track;
+          const tr = trackOf(week, track);
           const di = Math.min(day, list.length - 1);
           const prevIdx = /gjentak/i.test(d.name) && wk >= 3 ? wk - 3 : -1;
-          const ph = C.timer.t === 'emom' || C.timer.t === 'every' ? 'F.eks. 28 minutter eller 1:42' : C.timer.t === 'amrap' ? 'F.eks. 6 runder + 12 reps' : 'F.eks. 14:32';
+          const ref = d.ref ? absList.indexOf(d.ref.abs) : -1; // eldre økt med samme test
+          const ph = d.ph ?? (C.timer.t === 'emom' || C.timer.t === 'every' ? 'F.eks. 28 minutter eller 1:42' : C.timer.t === 'amrap' ? 'F.eks. 6 runder + 12 reps' : 'F.eks. 14:32');
           return (
             <ResultatBoks
               key={rkey(abs, tr, di)}
               placeholder={ph}
               saved={logg.results[rkey(abs, tr, di)]}
-              prev={prevIdx >= 0 ? logg.results[rkey(absList[prevIdx], tr, di)] : undefined}
-              prevLabel={prevIdx >= 0 ? `Uke ${labels[prevIdx]}` : undefined}
+              prev={ref >= 0 ? logg.results[rkey(d.ref!.abs, tr, d.ref!.day)] : prevIdx >= 0 ? logg.results[rkey(absList[prevIdx], tr, di)] : undefined}
+              prevLabel={ref >= 0 ? `Uke ${labels[ref]}` : prevIdx >= 0 ? `Uke ${labels[prevIdx]}` : undefined}
               onSave={(sc, no) => logg.saveResult(abs, tr, di, sc, no, lvl)}
             />
           );
         })()}
+
+        {micro && !demo && d.snacks && <Minuttpauser key={`${wk}-${day}`} snacks={d.snacks} abs={absList[wk]} day={Math.min(day, list.length - 1)} T={T} />}
 
         {(d.D ?? []).length > 0 && (
           <div className="card block" style={{ display: 'flex', gap: 20, alignItems: 'baseline', flexWrap: 'wrap' }}>

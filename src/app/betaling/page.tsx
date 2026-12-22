@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { getSession } from '@/lib/access';
-import { WEEKS, schedule } from '@/lib/program';
+import { WEEKS, schedule, daysOf, calendarWeekForAbs } from '@/lib/program';
 import { MemberNav } from '@/components/MemberNav';
 import { DarkFooter } from '@/components/Footer';
 
@@ -14,8 +14,9 @@ export default async function Page() {
   if (!user) redirect('/logg-inn?neste=/program');
   if (active) redirect('/program');
 
-  const week = WEEKS[schedule().weekIdx];
-  const days = sub?.track === 'gym' ? week.gym : week.home;
+  const sch = schedule();
+  const week = WEEKS[sch.weekIdx];
+  const days = daysOf(week, sub?.track ?? 'hjemme');
   const failed = sub && ['unpaid', 'incomplete', 'incomplete_expired'].includes(sub.status);
   const title = !sub ? 'Du er nesten inne.' : failed ? 'Betalingen gikk ikke gjennom.' : 'Medlemskapet ditt er avsluttet.';
   const text = !sub
@@ -41,7 +42,7 @@ export default async function Page() {
           </div>
         </div>
         <div className="dark summary" aria-label="Denne uka">
-          <div className="eyebrow">Uke {week.n} · {week.title}</div>
+          <div className="eyebrow">Uke {calendarWeekForAbs(sch.abs)} · {week.title}</div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             {days.map(d => (
               <div key={d.day} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, padding: '12px 16px', border: '1px solid #333', borderRadius: 14 }}>

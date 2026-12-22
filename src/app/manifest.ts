@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'PÅ MINUTTET',
     short_name: 'PÅ MINUTTET',
-    description: 'Ny EMOM-økt hver dag. Gym eller hjemme, fem nivåer, innebygd timer.',
+    description: 'Korte EMOM-økter hver uke, med fem nivåer og innebygd timer.',
     start_url: '/program',
     scope: '/',
     display: 'standalone',

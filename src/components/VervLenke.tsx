@@ -8,7 +8,7 @@ export default function VervLenke({ url }: { url: string }) {
     try { await navigator.clipboard.writeText(url); setMsg('Lenken er kopiert.'); } catch { setMsg('Marker lenken og kopier den manuelt.'); }
   }
   async function share() {
-    const text = 'Jeg trener med PÅ MINUTTET: ny økt hver dag, hjemme eller på gym. Første 7 dager er gratis.';
+    const text = 'Jeg trener med PÅ MINUTTET: nye korte økter hver uke, med klokka innebygd. Første 7 dager er gratis.';
     if (navigator.share) { try { await navigator.share({ title: 'PÅ MINUTTET', text, url }); } catch { /* avbrutt */ } }
     else copy();
   }

@@ -6,13 +6,14 @@ export const metadata: Metadata = { title: 'Personvern' };
 
 export default function Page() {
   return (
-    <DocPage eyebrow="Personvern" title="Personvernerklæring" updated="30. september 2026">
+    <DocPage eyebrow="Personvern" title="Personvernerklæring" updated="27. desember 2026">
       <h2>Behandlingsansvarlig</h2>
       <p>Erlend Namsvatn ENK, org.nr. 914 829 216, Kvernbakken 175, 4355 Kverneland, er ansvarlig for behandlingen av personopplysningene dine. Kontakt: <a href={`mailto:${CONTACT}`}>{CONTACT}</a>.</p>
       <h2>Hva vi lagrer, og hvorfor</h2>
       <ul>
         <li><b>E-post og innloggingsdata</b> for å gi deg tilgang til medlemsområdet. Grunnlag: avtale (GDPR art. 6 nr. 1 b).</li>
         <li><b>Abonnementsstatus</b> (plan, prøveperiode, periodeslutt) for å styre tilgangen. Grunnlag: avtale.</li>
+        <li><b>Resultater, notater og minuttpauser</b> du selv registrerer i programmet, for å vise deg fremgangen din. Bare du ser dem i programmet. Grunnlag: avtale.</li>
         <li><b>Betalingsopplysninger</b> behandles av Stripe. Vi ser aldri kortnummeret ditt. Kvitteringer oppbevares i 5 år etter bokføringsloven. Grunnlag: rettslig forpliktelse (art. 6 nr. 1 c).</li>
         <li><b>E-post fra gratis-PDF-en</b> for å sende deg nyhetsbrev. Grunnlag: samtykke (art. 6 nr. 1 a). Du kan melde deg av når som helst.</li>
         <li><b>Samtykke til umiddelbar levering</b> og tidspunktet for det, som dokumentasjon av kjøpet.</li>

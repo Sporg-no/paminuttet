@@ -1,23 +1,12 @@
 import data from '@/content/program.json';
 import release from '@/content/release.json';
 
-export type Timer =
-  | { t: 'emom'; m: number }
-  | { t: 'amrap'; m: number }
-  | { t: 'every'; each: number; rounds: number }
-  | { t: 'up'; cap: number };
-export type Row = [string, string, string, string, string, string];
-export type Day = {
-  short: string; day: string; name: string; dur: string;
-  optional?: boolean; benchmark?: boolean;
-  A: string[];
-  B: { t: string; l: string[] } | null;
-  C: { fmt: string; timer: Timer; rows: Row[]; score: string };
-  D: string[];
-};
-export type Week = { n: number; title: string; intro: string; gym: Day[]; home: Day[] };
+import { isMicro, type Week } from './week';
+export * from './week';
 
 export const WEEKS = (data as unknown as { weeks: Week[] }).weeks;
+/** Er uka som ligger ute nå mikrotrening? Forside og påmelding bytter tekst samtidig som uka slippes. */
+export const microLive = (now = new Date()) => isMicro(WEEKS[schedule(now).weekIdx]);
 export const LEVELS = ['Grunnmur', 'Nivå 1', 'Nivå 2', 'Nivå 3', 'Nivå 4'];
 
 const WEEK_MS = 7 * 24 * 3600 * 1000;
