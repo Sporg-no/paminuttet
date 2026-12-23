@@ -7,7 +7,7 @@ import ProgramView from '../program/ProgramView';
 
 export const metadata: Metadata = {
   title: 'Dagens økt · gratis',
-  description: 'Prøv dagens EMOM-økt fra PÅ MINUTTET med timer og fem nivåer. Gym eller hjemme.',
+  description: 'Prøv dagens økt fra PÅ MINUTTET med timer og fem nivåer. Uten innlogging.',
 };
 export const dynamic = 'force-dynamic';
 

@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { supabaseAdmin } from '@/lib/supabase/admin';
 import { ACTIVE, hasAccess } from '@/lib/access';
-import { WEEKS, schedule, calendarWeekForAbs } from '@/lib/program';
+import { WEEKS, schedule, calendarWeekForAbs, daysOf } from '@/lib/program';
 import { sendMail } from '@/lib/mail';
 import { newWeekEmail } from '@/lib/emails';
 
@@ -40,7 +40,7 @@ export async function GET(req: NextRequest) {
   for (const s of live) {
     const to = emailOf.get(s.user_id);
     if (!to) continue;
-    const days = (s.track === 'gym' ? week.gym : week.home).map(d => `${d.day}: ${d.name}${d.optional ? ' (valgfri)' : ''}`);
+    const days = daysOf(week, s.track === 'gym' ? 'gym' : 'hjemme').map(d => `${d.day}: ${d.name}${d.optional ? ' (valgfri)' : ''}`);
     const m = newWeekEmail({ weekN: calendarWeekForAbs(sch.abs), title: week.title, intro: week.intro, days });
     const ok = await sendMail(to, m.subject, m.text, { html: m.html, idempotencyKey: `ny-uke-${sch.abs}-${s.user_id}` });
     if (ok) sent++;

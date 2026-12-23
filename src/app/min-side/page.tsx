@@ -9,7 +9,7 @@ import SetPassword from '@/components/SetPassword';
 import VervLenke from '@/components/VervLenke';
 import { supabaseAdmin } from '@/lib/supabase/admin';
 import { siteUrl } from '@/lib/env';
-import { WEEKS, calendarWeekForAbs } from '@/lib/program';
+import { WEEKS, calendarWeekForAbs, daysOf } from '@/lib/program';
 import { LIFTS, e1rm } from '@/lib/strength';
 
 export const metadata: Metadata = { title: 'Min side' };
@@ -32,7 +32,7 @@ export default async function Page() {
   const { data: maks } = await admin.from('prs').select('lift, kg, reps').eq('user_id', user.id);
   const logg = (res ?? []).map(r => {
     const w = WEEKS[(r.week_abs - 1) % WEEKS.length];
-    const day = (r.track === 'gym' ? w?.gym : w?.home)?.[r.day_idx];
+    const day = (w ? daysOf(w, r.track === 'gym' ? 'gym' : 'hjemme') : [])[r.day_idx];
     return { uke: calendarWeekForAbs(r.week_abs), dag: day?.short ?? '', navn: day?.name ?? '', spor: r.track === 'gym' ? 'Gym' : 'Hjemme', score: r.score as string, note: (r.note as string | null) ?? '' };
   });
 

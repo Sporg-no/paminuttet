@@ -17,10 +17,10 @@ const site = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').repla
 export const metadata: Metadata = {
   metadataBase: new URL(site),
   title: { default: 'PÅ MINUTTET – EMOM-trening på norsk', template: '%s · PÅ MINUTTET' },
-  description: 'Ny EMOM-økt hver dag. Gym eller hjemme, fem nivåer, innebygd timer. 7 dager gratis.',
+  description: 'Korte EMOM-økter hver uke, med fem nivåer og innebygd timer. 7 dager gratis.',
   openGraph: {
     title: 'PÅ MINUTTET – trening som holder tiden',
-    description: 'Ny EMOM-økt hver dag. Gym eller hjemme, fem nivåer. 7 dager gratis.',
+    description: 'Korte EMOM-økter hver uke, med fem nivåer og innebygd timer. 7 dager gratis.',
     images: ['/media/pdf-forside.png'],
     locale: 'nb_NO',
     type: 'website',
