@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: 'Personvern' };
 
 export default function Page() {
   return (
-    <DocPage eyebrow="Personvern" title="Personvernerklæring" updated="27. desember 2026">
+    <DocPage eyebrow="Personvern" title="Personvernerklæring" updated="23. desember 2026">
       <h2>Behandlingsansvarlig</h2>
       <p>Erlend Namsvatn ENK, org.nr. 914 829 216, Kvernbakken 175, 4355 Kverneland, er ansvarlig for behandlingen av personopplysningene dine. Kontakt: <a href={`mailto:${CONTACT}`}>{CONTACT}</a>.</p>
       <h2>Hva vi lagrer, og hvorfor</h2>

@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: 'Vilkår' };
 
 export default function Page() {
   return (
-    <DocPage eyebrow="Vilkår" title="Vilkår for medlemskap" updated="27. desember 2026">
+    <DocPage eyebrow="Vilkår" title="Vilkår for medlemskap" updated="23. desember 2026">
       <h2>1. Hvem du handler med</h2>
       <p>PÅ MINUTTET drives av Erlend Namsvatn ENK, org.nr. 914 829 216, Kvernbakken 175, 4355 Kverneland. E-post: <a href={`mailto:${CONTACT}`}>{CONTACT}</a>.</p>
       <h2>2. Tjenesten</h2>
