@@ -95,7 +95,7 @@ export function leadNurtureEmail(step: 1 | 2, o: { unsubUrl: string; promo: stri
       'Hei! Erlend her, jeg lager PÅ MINUTTET. Du lastet ned PDF-en med 20 EMOM-er for noen dager siden.',
       'Har du testet en av øktene? Svar gjerne på denne e-posten og si hvilken. Jeg leser alle svar selv.',
       `Vil du slippe å velge økt selv, ligger det nye økter klare hver uke i medlemskapet. ${microLive() ? '10 minutter, hjemme eller gym' : 'Gym eller hjemme'}, fem nivåer, og en timer som teller minuttene for deg. De første 7 dagene er gratis, og du avslutter når du vil.`,
-      `Vil du kjenne på det først? Dagens økt fra programmet, med timer, ligger åpent her: ${site}/dagens-okt`,
+      `Vil du kjenne på det først? Ukas gratisøkt fra programmet, med timer, ligger åpent her: ${site}/dagens-okt`,
       ...(o.promo ? [o.promo] : []),
     ];
     return {
@@ -113,7 +113,7 @@ export function leadNurtureEmail(step: 1 | 2, o: { unsubUrl: string; promo: stri
     'Timeren ligger i økta. Du følger raden som lyser.',
     micro ? 'Hjemme trenger du gulv, en stol og en ryggsekk. Har du tilgang på gym, velger du Gym.' : 'Hjemme-sporet trenger bare gulv, en stol og et bord.',
   ];
-  const paragraphs = ['PDF-en har 20 økter. Medlemskapet har nye hver uke, og et opplegg som bygger seg opp uke for uke.', `Prøv dagens økt med timer, uten innlogging: ${site}/dagens-okt`];
+  const paragraphs = ['PDF-en har 20 økter. Medlemskapet har nye hver uke, og et opplegg som bygger seg opp uke for uke.', `Prøv ukas gratisøkt med timer, uten innlogging: ${site}/dagens-okt`];
   return {
     subject: 'Slik ser en uke i PÅ MINUTTET ut',
     text: `${paragraphs.join('\n\n')}\n\n${list.map(l => '- ' + l).join('\n')}\n\n${o.promo ? o.promo + '\n\n' : ''}Prøv 7 dager gratis: ${start}\n\nHilsen Erlend, PÅ MINUTTET\n\n${unsubText}`,

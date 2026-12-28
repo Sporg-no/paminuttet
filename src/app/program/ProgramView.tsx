@@ -220,7 +220,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
         {demo && (
           <div className="card demo-cta">
             <div className="eyebrow">Gratis · uten innlogging</div>
-            <div style={{ fontSize: 16, lineHeight: 1.5 }}>Dagens økt fra programmet. Velg nivå, trykk <b>Start klokka</b> og følg raden som lyser.</div>
+            <div style={{ fontSize: 16, lineHeight: 1.5 }}>Ukas gratisøkt. Medlemmer får seks økter i uka. Velg nivå, trykk <b>Start klokka</b> og følg raden som lyser.</div>
           </div>
         )}
         {!demo && (
@@ -266,7 +266,7 @@ export default function ProgramView({ demo = false, weeks, labels, absList, cycl
         )}
 
         <div className="fade" key={`${wk}-${track}-${day}`}>
-          <div className="eyebrow">{d.day} · {track === 'gym' ? 'Gym' : 'Hjemme'}{micro ? ` · ${d.dur}` : ''} · uke {weekNo}{d.optional ? ' · valgfri' : ''}{d.benchmark ? ' · test' : ''}</div>
+          <div className="eyebrow">{demo ? 'Gratis' : d.day} · {track === 'gym' ? 'Gym' : 'Hjemme'}{micro ? ` · ${d.dur}` : ''} · uke {weekNo}{d.optional ? ' · valgfri' : ''}{d.benchmark ? ' · test' : ''}</div>
           <h1>{d.name}</h1>
           {day === 0 && !demo && <p style={{ margin: '10px 0 0', fontSize: 16, color: 'var(--body)' }}>{week.intro}</p>}
           {/gjentak/i.test(d.name) && wk >= 3 && (
