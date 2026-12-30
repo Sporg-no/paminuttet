@@ -10483,6 +10483,2222 @@
      ]
     }
    ]
+  },
+  {
+   "n": 14,
+   "title": "Mer volum",
+   "micro": true,
+   "intro": "Samme ti minutter, litt mer arbeid. Mandag og tirsdag bygger på testene fra forrige uke, og onsdag er én lang runde i jevn fart. Torsdag, fredag og lørdag er valgfrie. Minuttpausene er vanskeligere enn sist: ett bein, stopp i bunnen eller rolig ned. Er du ny, trenger du ikke ha tatt testene. Velg nivå og start mandag.",
+   "gym": [
+    {
+     "short": "Man",
+     "day": "Mandag",
+     "name": "Tunge firere",
+     "dur": "10 min",
+     "ref": {
+      "abs": 13,
+      "day": 0
+     },
+     "C": {
+      "fmt": "4:00 opp i vekt · 6:00 EMOM",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "8 knebøy med tom stang",
+          "8 knebøy med tom stang",
+          "8 knebøy med tom stang",
+          "8 knebøy med tom stang",
+          "8 knebøy uten vekt"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "5 knebøy på 40 %",
+          "5 knebøy på 40 %",
+          "5 knebøy på 40 %",
+          "5 knebøy på 40 %",
+          "5 goblet squats (6 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "3 knebøy på 60 %",
+          "3 knebøy på 55 %",
+          "3 knebøy på 50 %",
+          "3 knebøy på 50 %",
+          "5 goblet squats (8 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "4 knebøy på 75 %",
+          "4 knebøy på 70 %",
+          "4 knebøy på 65 %",
+          "4 knebøy på 60 %",
+          "8 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "4 knebøy på 75 %",
+          "4 knebøy på 70 %",
+          "4 knebøy på 65 %",
+          "4 knebøy på 60 %",
+          "8 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "4 knebøy på 75 %",
+          "4 knebøy på 70 %",
+          "4 knebøy på 65 %",
+          "4 knebøy på 60 %",
+          "8 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "4 knebøy på 75 %",
+          "4 knebøy på 70 %",
+          "4 knebøy på 65 %",
+          "4 knebøy på 60 %",
+          "8 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "4 knebøy på 75 %",
+          "4 knebøy på 70 %",
+          "4 knebøy på 65 %",
+          "4 knebøy på 60 %",
+          "8 goblet squats (10 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "4 knebøy på 75 %",
+          "4 knebøy på 70 %",
+          "4 knebøy på 65 %",
+          "4 knebøy på 60 %",
+          "8 goblet squats (10 kg)"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "8 knebøy med tom stang",
+        "8 knebøy med tom stang",
+        "8 knebøy med tom stang",
+        "8 knebøy med tom stang",
+        "8 knebøy uten vekt"
+       ],
+       [
+        "Opp i vekt, minutt 3",
+        "5 knebøy på 40 %",
+        "5 knebøy på 40 %",
+        "5 knebøy på 40 %",
+        "5 knebøy på 40 %",
+        "5 goblet squats (6 kg)"
+       ],
+       [
+        "Opp i vekt, minutt 4",
+        "3 knebøy på 60 %",
+        "3 knebøy på 55 %",
+        "3 knebøy på 50 %",
+        "3 knebøy på 50 %",
+        "5 goblet squats (8 kg)"
+       ],
+       [
+        "Knebøy, hvert minutt 5–10",
+        "4 knebøy på 75 %",
+        "4 knebøy på 70 %",
+        "4 knebøy på 65 %",
+        "4 knebøy på 60 %",
+        "8 goblet squats (10 kg)"
+       ]
+      ],
+      "score": "Vekta på stanga. Samme vekt som i uke 53, én rep mer hvert minutt. Sett sikringsarmene i stativet, og gå ned 5 kg hvis farten stopper opp."
+     },
+     "ph": "F.eks. 80 kg",
+     "snacks": [
+      [
+       "Push-ups, rolig ned",
+       "3 sekunder ned, vanlig fart opp. På knær eller mot kjøkkenbenken går fint."
+      ],
+      [
+       "Splittknebøy",
+       "30 sekunder per bein. Hold i en stol om du trenger støtte."
+      ],
+      [
+       "Sideplanke",
+       "30 sekunder per side. På knær hvis du trenger det."
+      ]
+     ]
+    },
+    {
+     "short": "Tir",
+     "day": "Tirsdag",
+     "name": "Press og trekk",
+     "dur": "10 min",
+     "ref": {
+      "abs": 13,
+      "day": 1
+     },
+     "C": {
+      "fmt": "4:00 opp i vekt · 6:00 EMOM",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "5 scap pull-ups og 10 benkpress med tom stang",
+          "5 scap pull-ups og 10 benkpress med tom stang",
+          "5 scap pull-ups og 10 benkpress med tom stang",
+          "5 scap pull-ups og 10 benkpress med tom stang",
+          "5 ring rows og 5 push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "5 benkpress på 45 %",
+          "5 benkpress på 45 %",
+          "5 benkpress på 45 %",
+          "5 benkpress på 45 %",
+          "6 gulvpress med lette manualer"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "Hvile, og legg vekt på stanga",
+          "Hvile, og legg vekt på stanga",
+          "Hvile, og legg vekt på stanga",
+          "Hvile, og legg vekt på stanga",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "8 benkpress på 65 %",
+          "8 benkpress på 60 %",
+          "8 benkpress på 55 %",
+          "8 benkpress på 50 %",
+          "10 gulvpress med manualer (6/4 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 5,
+         "v": [
+          "7 strict pull-ups",
+          "5 strict pull-ups",
+          "5 pull-ups med strikk",
+          "8 ring rows",
+          "8 ring rows, høy vinkel"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "8 benkpress på 65 %",
+          "8 benkpress på 60 %",
+          "8 benkpress på 55 %",
+          "8 benkpress på 50 %",
+          "10 gulvpress med manualer (6/4 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 5,
+         "v": [
+          "7 strict pull-ups",
+          "5 strict pull-ups",
+          "5 pull-ups med strikk",
+          "8 ring rows",
+          "8 ring rows, høy vinkel"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "8 benkpress på 65 %",
+          "8 benkpress på 60 %",
+          "8 benkpress på 55 %",
+          "8 benkpress på 50 %",
+          "10 gulvpress med manualer (6/4 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Maks strict pull-ups",
+          "Maks strict pull-ups",
+          "Maks pull-ups med strikk",
+          "Maks ring rows",
+          "Maks ring rows, høy vinkel"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "5 scap pull-ups og 10 benkpress med tom stang",
+        "5 scap pull-ups og 10 benkpress med tom stang",
+        "5 scap pull-ups og 10 benkpress med tom stang",
+        "5 scap pull-ups og 10 benkpress med tom stang",
+        "5 ring rows og 5 push-ups mot benk"
+       ],
+       [
+        "Opp i vekt, minutt 3",
+        "5 benkpress på 45 %",
+        "5 benkpress på 45 %",
+        "5 benkpress på 45 %",
+        "5 benkpress på 45 %",
+        "6 gulvpress med lette manualer"
+       ],
+       [
+        "Hvile, minutt 4",
+        "Hvile, og legg vekt på stanga",
+        "Hvile, og legg vekt på stanga",
+        "Hvile, og legg vekt på stanga",
+        "Hvile, og legg vekt på stanga",
+        "Hvile"
+       ],
+       [
+        "Benkpress, tre sett",
+        "8 benkpress på 65 %",
+        "8 benkpress på 60 %",
+        "8 benkpress på 55 %",
+        "8 benkpress på 50 %",
+        "10 gulvpress med manualer (6/4 kg)"
+       ],
+       [
+        "Trekk, to sett",
+        "7 strict pull-ups",
+        "5 strict pull-ups",
+        "5 pull-ups med strikk",
+        "8 ring rows",
+        "8 ring rows, høy vinkel"
+       ],
+       [
+        "Siste sett trekk",
+        "Maks strict pull-ups",
+        "Maks strict pull-ups",
+        "Maks pull-ups med strikk",
+        "Maks ring rows",
+        "Maks ring rows, høy vinkel"
+       ]
+      ],
+      "score": "Reps i siste sett trekk. Trener du alene, bruk sikringsarmer eller ta manualer på benken."
+     },
+     "ph": "F.eks. 7",
+     "snacks": [
+      [
+       "Knebøy med stopp",
+       "Hold 2 sekunder nederst. Færre reps enn forrige uke er riktig."
+      ],
+      [
+       "Tåhev på ett bein",
+       "30 sekunder per bein. Hold i en vegg."
+      ],
+      [
+       "Sideplanke",
+       "30 sekunder per side. På knær hvis du trenger det."
+      ]
+     ]
+    },
+    {
+     "short": "Ons",
+     "day": "Onsdag",
+     "name": "Fire drag",
+     "dur": "10 min",
+     "C": {
+      "fmt": "4 × 1:00 hardt · 1:00 rolig",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 120,
+         "r": 0,
+         "v": [
+          "Rolig ro, ski eller sykkel",
+          "Rolig ro, ski eller sykkel",
+          "Rolig ro, ski eller sykkel",
+          "Rolig ro, ski eller sykkel",
+          "Rolig ro, ski eller sykkel"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "Hardt, 9 av 10",
+          "Hardt, 9 av 10",
+          "Hardt, 8 av 10",
+          "Raskt, 7 av 10",
+          "Raskt, 6 av 10"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "Hardt, 9 av 10",
+          "Hardt, 9 av 10",
+          "Hardt, 8 av 10",
+          "Raskt, 7 av 10",
+          "Raskt, 6 av 10"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "Hardt, 9 av 10",
+          "Hardt, 9 av 10",
+          "Hardt, 8 av 10",
+          "Raskt, 7 av 10",
+          "Raskt, 6 av 10"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "Hardt, 9 av 10",
+          "Hardt, 9 av 10",
+          "Hardt, 8 av 10",
+          "Raskt, 7 av 10",
+          "Raskt, 6 av 10"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig",
+          "Helt rolig"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Rolig start, 2 minutter",
+        "Rolig ro, ski eller sykkel",
+        "Rolig ro, ski eller sykkel",
+        "Rolig ro, ski eller sykkel",
+        "Rolig ro, ski eller sykkel",
+        "Rolig ro, ski eller sykkel"
+       ],
+       [
+        "1 minutt hardt",
+        "Hardt, 9 av 10",
+        "Hardt, 9 av 10",
+        "Hardt, 8 av 10",
+        "Raskt, 7 av 10",
+        "Raskt, 6 av 10"
+       ],
+       [
+        "1 minutt rolig",
+        "Helt rolig",
+        "Helt rolig",
+        "Helt rolig",
+        "Helt rolig",
+        "Helt rolig"
+       ]
+      ],
+      "score": "Kalorier totalt i de fire harde minuttene. Det siste draget skal være like bra som det første."
+     },
+     "ph": "F.eks. 62",
+     "snacks": [
+      [
+       "Knebøy med stopp",
+       "Hold 2 sekunder nederst. Færre reps enn forrige uke er riktig."
+      ],
+      [
+       "Push-ups, rolig ned",
+       "3 sekunder ned, vanlig fart opp. På knær eller mot kjøkkenbenken går fint."
+      ],
+      [
+       "Seteløft på ett bein",
+       "30 sekunder per bein. Begge beina i gulvet er lettere."
+      ]
+     ]
+    },
+    {
+     "short": "Tor",
+     "day": "Torsdag",
+     "name": "Bæreminuttet",
+     "dur": "8 min",
+     "optional": true,
+     "C": {
+      "fmt": "8:00 EMOM · 2 runder · rolig",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "40 m farmers carry (24/16 kg)",
+          "40 m farmers carry (20/12 kg)",
+          "40 m farmers carry (16/12 kg)",
+          "40 m farmers carry (12/8 kg)",
+          "40 m farmers carry (8/6 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "16 box step-ups",
+          "14 box step-ups",
+          "12 box step-ups",
+          "10 box step-ups",
+          "10 step-ups på lav kasse"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "12 hengende knehev",
+          "10 hengende knehev",
+          "8 hengende knehev",
+          "8 liggende knehev",
+          "6 liggende knehev"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "25 s sideplanke per side",
+          "20 s sideplanke per side",
+          "20 s sideplanke per side",
+          "15 s sideplanke per side",
+          "15 s sideplanke per side, på knær"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "40 m farmers carry (24/16 kg)",
+          "40 m farmers carry (20/12 kg)",
+          "40 m farmers carry (16/12 kg)",
+          "40 m farmers carry (12/8 kg)",
+          "40 m farmers carry (8/6 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "16 box step-ups",
+          "14 box step-ups",
+          "12 box step-ups",
+          "10 box step-ups",
+          "10 step-ups på lav kasse"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "12 hengende knehev",
+          "10 hengende knehev",
+          "8 hengende knehev",
+          "8 liggende knehev",
+          "6 liggende knehev"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "25 s sideplanke per side",
+          "20 s sideplanke per side",
+          "20 s sideplanke per side",
+          "15 s sideplanke per side",
+          "15 s sideplanke per side, på knær"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Farmers carry, 40 meter",
+        "2 × 24/16 kg",
+        "2 × 20/12 kg",
+        "2 × 16/12 kg",
+        "2 × 12/8 kg",
+        "2 × 8/6 kg"
+       ],
+       [
+        "Box step-ups, vekslende",
+        "16",
+        "14",
+        "12",
+        "10",
+        "10 på lav kasse"
+       ],
+       [
+        "Hengende knehev",
+        "12",
+        "10",
+        "8",
+        "8 liggende knehev",
+        "6 liggende knehev"
+       ],
+       [
+        "Sideplanke, per side",
+        "25 s",
+        "20 s",
+        "20 s",
+        "15 s",
+        "15 s på knær"
+       ]
+      ],
+      "score": "Ingen score å jage. Gå med rett rygg og rolige steg."
+     },
+     "ph": "Gjort",
+     "snacks": [
+      [
+       "Trappegang",
+       "Opp og ned trappa i ett minutt. Har du ikke trapp, gå på et trinn eller marsjer på stedet."
+      ],
+      [
+       "Seteløft på ett bein",
+       "30 sekunder per bein. Begge beina i gulvet er lettere."
+      ],
+      [
+       "Wall sit",
+       "Ryggen mot veggen, lårene vannrett. Kort pause er lov."
+      ]
+     ]
+    },
+    {
+     "short": "Fre",
+     "day": "Fredag",
+     "name": "Tretti-tretti",
+     "dur": "10 min",
+     "optional": true,
+     "C": {
+      "fmt": "6 × 30 sekunder raskt · 30 sekunder rolig",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 120,
+         "r": 0,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Rolig jogg eller gange",
+          "Gange",
+          "Gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 120,
+         "r": 3,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Rolig jogg eller gange",
+          "Gange",
+          "Gange"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Rolig ut, 2 minutter",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Rolig jogg eller gange",
+        "Gange",
+        "Gange"
+       ],
+       [
+        "30 sekunder raskt",
+        "Løp fort",
+        "Løp",
+        "Løp i kontrollert fart",
+        "Jogg",
+        "Gå så fort du kan"
+       ],
+       [
+        "30 sekunder rolig",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Gange",
+        "Gange",
+        "Rolig gange"
+       ],
+       [
+        "Rolig hjem, 2 minutter",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Rolig jogg eller gange",
+        "Gange",
+        "Gange"
+       ]
+      ],
+      "score": "Klokka piper ved hvert bytte. Den sjette skal gå like fort som den første. Er det glatt, gå i motbakke eller trapp."
+     },
+     "ph": "Gjort",
+     "snacks": [
+      [
+       "Knebøy med stopp",
+       "Hold 2 sekunder nederst. Færre reps enn forrige uke er riktig."
+      ],
+      [
+       "Tåhev på ett bein",
+       "30 sekunder per bein. Hold i en vegg."
+      ],
+      [
+       "Sideplanke",
+       "30 sekunder per side. På knær hvis du trenger det."
+      ]
+     ]
+    },
+    {
+     "short": "Lør",
+     "day": "Lørdag",
+     "name": "Fire stasjoner Gym",
+     "dur": "10 min",
+     "optional": true,
+     "C": {
+      "fmt": "4 × 1:00 maks · 1:00 hvile mellom",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro",
+          "Rolig ro"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "5 knebøy, 5 lette wallballs og 5 lette KB-sving",
+          "5 knebøy, 5 lette wallballs og 5 lette KB-sving",
+          "5 knebøy, 5 lette wallballs og 5 lette KB-sving",
+          "5 knebøy, 5 lette wallballs og 5 lette KB-sving",
+          "5 knebøy ned til stol og 5 lette KB-markløft"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "Maks kalorier på ro",
+          "Maks kalorier på ro",
+          "Maks kalorier på ro",
+          "Maks kalorier på ro",
+          "Maks kalorier på ro"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "Maks wallballs (9/6 kg)",
+          "Maks wallballs (9/6 kg)",
+          "Maks wallballs (6/4 kg)",
+          "Maks wallballs (6/4 kg)",
+          "Maks wallballs (4/3 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "Maks KB-sving (24/16 kg)",
+          "Maks KB-sving (20/12 kg)",
+          "Maks KB-sving (16/12 kg)",
+          "Maks KB-sving (12/8 kg)",
+          "Maks KB-markløft (12/8 kg)"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 5,
+         "v": [
+          "Maks burpees",
+          "Maks burpees",
+          "Maks burpees",
+          "Maks step-back burpees",
+          "Maks step-back burpees"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Gå rolig og regn sammen",
+          "Gå rolig og regn sammen",
+          "Gå rolig og regn sammen",
+          "Gå rolig og regn sammen",
+          "Gå rolig og regn sammen"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro",
+        "Rolig ro"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "5 knebøy, 5 lette wallballs og 5 lette KB-sving",
+        "5 knebøy, 5 lette wallballs og 5 lette KB-sving",
+        "5 knebøy, 5 lette wallballs og 5 lette KB-sving",
+        "5 knebøy, 5 lette wallballs og 5 lette KB-sving",
+        "5 knebøy ned til stol og 5 lette KB-markløft"
+       ],
+       [
+        "Stasjon 1",
+        "Maks kalorier på ro",
+        "Maks kalorier på ro",
+        "Maks kalorier på ro",
+        "Maks kalorier på ro",
+        "Maks kalorier på ro"
+       ],
+       [
+        "Stasjon 2",
+        "Maks wallballs (9/6 kg)",
+        "Maks wallballs (9/6 kg)",
+        "Maks wallballs (6/4 kg)",
+        "Maks wallballs (6/4 kg)",
+        "Maks wallballs (4/3 kg)"
+       ],
+       [
+        "Stasjon 3",
+        "Maks KB-sving (24/16 kg)",
+        "Maks KB-sving (20/12 kg)",
+        "Maks KB-sving (16/12 kg)",
+        "Maks KB-sving (12/8 kg)",
+        "Maks KB-markløft (12/8 kg)"
+       ],
+       [
+        "Stasjon 4",
+        "Maks burpees",
+        "Maks burpees",
+        "Maks burpees",
+        "Maks step-back burpees",
+        "Maks step-back burpees"
+       ],
+       [
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile"
+       ]
+      ],
+      "score": "Kalorier og reps på de fire stasjonene lagt sammen."
+     },
+     "ph": "F.eks. 95",
+     "snacks": [
+      [
+       "Trappegang",
+       "Opp og ned trappa i ett minutt. Har du ikke trapp, gå på et trinn eller marsjer på stedet."
+      ],
+      [
+       "Push-ups, rolig ned",
+       "3 sekunder ned, vanlig fart opp. På knær eller mot kjøkkenbenken går fint."
+      ],
+      [
+       "Seteløft på ett bein",
+       "30 sekunder per bein. Begge beina i gulvet er lettere."
+      ]
+     ]
+    }
+   ],
+   "home": [
+    {
+     "short": "Man",
+     "day": "Mandag",
+     "name": "Førti sekunder",
+     "dur": "10 min",
+     "ref": {
+      "abs": 13,
+      "day": 0
+     },
+     "C": {
+      "fmt": "4 × 40 sekunder knebøy · skuldertapp mellom",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Marsj på stedet"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "5 rolige knebøy og 5 utfall per bein",
+          "5 rolige knebøy og 5 utfall per bein",
+          "5 rolige knebøy og 5 utfall per bein",
+          "5 rolige knebøy og 5 utfall per bein",
+          "5 knebøy ned til stol og 5 armsirkler hver vei"
+         ]
+        },
+        {
+         "s": 40,
+         "r": 2,
+         "v": [
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks knebøy ned til stol"
+         ]
+        },
+        {
+         "s": 20,
+         "r": 3,
+         "v": [
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "30 skuldertapp",
+          "24 skuldertapp",
+          "20 skuldertapp",
+          "16 skuldertapp",
+          "12 skuldertapp på knær"
+         ]
+        },
+        {
+         "s": 40,
+         "r": 2,
+         "v": [
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks knebøy ned til stol"
+         ]
+        },
+        {
+         "s": 20,
+         "r": 3,
+         "v": [
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "30 skuldertapp",
+          "24 skuldertapp",
+          "20 skuldertapp",
+          "16 skuldertapp",
+          "12 skuldertapp på knær"
+         ]
+        },
+        {
+         "s": 40,
+         "r": 2,
+         "v": [
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks knebøy ned til stol"
+         ]
+        },
+        {
+         "s": 20,
+         "r": 3,
+         "v": [
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "30 skuldertapp",
+          "24 skuldertapp",
+          "20 skuldertapp",
+          "16 skuldertapp",
+          "12 skuldertapp på knær"
+         ]
+        },
+        {
+         "s": 40,
+         "r": 2,
+         "v": [
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks knebøy ned til stol"
+         ]
+        },
+        {
+         "s": 20,
+         "r": 3,
+         "v": [
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet",
+          "Hvile, skriv ned tallet"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "30 skuldertapp",
+          "24 skuldertapp",
+          "20 skuldertapp",
+          "16 skuldertapp",
+          "12 skuldertapp på knær"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Marsj på stedet"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "5 rolige knebøy og 5 utfall per bein",
+        "5 rolige knebøy og 5 utfall per bein",
+        "5 rolige knebøy og 5 utfall per bein",
+        "5 rolige knebøy og 5 utfall per bein",
+        "5 knebøy ned til stol og 5 armsirkler hver vei"
+       ],
+       [
+        "40 sekunder knebøy",
+        "Maks luftknebøy",
+        "Maks luftknebøy",
+        "Maks luftknebøy",
+        "Maks luftknebøy",
+        "Maks knebøy ned til stol"
+       ],
+       [
+        "20 sekunder hvile",
+        "Hvile, skriv ned tallet",
+        "Hvile, skriv ned tallet",
+        "Hvile, skriv ned tallet",
+        "Hvile, skriv ned tallet",
+        "Hvile, skriv ned tallet"
+       ],
+       [
+        "Skuldertapp i planke",
+        "30",
+        "24",
+        "20",
+        "16",
+        "12 på knær"
+       ]
+      ],
+      "score": "Knebøy totalt i de fire rundene. Tok du Knebøytesten i uke 53, er målet å slå det tallet."
+     },
+     "ph": "F.eks. 96",
+     "snacks": [
+      [
+       "Push-ups, rolig ned",
+       "3 sekunder ned, vanlig fart opp. På knær eller mot kjøkkenbenken går fint."
+      ],
+      [
+       "Splittknebøy",
+       "30 sekunder per bein. Hold i en stol om du trenger støtte."
+      ],
+      [
+       "Sideplanke",
+       "30 sekunder per side. På knær hvis du trenger det."
+      ]
+     ]
+    },
+    {
+     "short": "Tir",
+     "day": "Tirsdag",
+     "name": "Push-up-banken",
+     "dur": "10 min",
+     "ref": {
+      "abs": 13,
+      "day": 1
+     },
+     "C": {
+      "fmt": "8:00 EMOM · push-ups og seteløft",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Marsj på stedet"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "5 inchworm og 5 rolige push-ups på knær",
+          "5 inchworm og 5 rolige push-ups på knær",
+          "5 inchworm og 5 rolige push-ups på knær",
+          "5 inchworm og 5 rolige push-ups på knær",
+          "10 armsirkler hver vei og 5 push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "14 push-ups",
+          "11 push-ups",
+          "8 push-ups",
+          "8 push-ups på knær",
+          "8 push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "10 seteløft per bein",
+          "20 seteløft",
+          "16 seteløft",
+          "14 seteløft",
+          "12 seteløft"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "14 push-ups",
+          "11 push-ups",
+          "8 push-ups",
+          "8 push-ups på knær",
+          "8 push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "10 seteløft per bein",
+          "20 seteløft",
+          "16 seteløft",
+          "14 seteløft",
+          "12 seteløft"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "14 push-ups",
+          "11 push-ups",
+          "8 push-ups",
+          "8 push-ups på knær",
+          "8 push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "10 seteløft per bein",
+          "20 seteløft",
+          "16 seteløft",
+          "14 seteløft",
+          "12 seteløft"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "Maks push-ups",
+          "Maks push-ups",
+          "Maks push-ups",
+          "Maks push-ups på knær",
+          "Maks push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "10 seteløft per bein",
+          "20 seteløft",
+          "16 seteløft",
+          "14 seteløft",
+          "12 seteløft"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Marsj på stedet"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "5 inchworm og 5 rolige push-ups på knær",
+        "5 inchworm og 5 rolige push-ups på knær",
+        "5 inchworm og 5 rolige push-ups på knær",
+        "5 inchworm og 5 rolige push-ups på knær",
+        "10 armsirkler hver vei og 5 push-ups mot benk"
+       ],
+       [
+        "Push-ups, tre sett",
+        "14",
+        "11",
+        "8",
+        "8 på knær",
+        "8 mot benk"
+       ],
+       [
+        "Siste sett",
+        "Maks push-ups",
+        "Maks push-ups",
+        "Maks push-ups",
+        "Maks push-ups på knær",
+        "Maks push-ups mot benk"
+       ],
+       [
+        "Seteløft",
+        "10 per bein, på ett bein",
+        "20",
+        "16",
+        "14",
+        "12"
+       ]
+      ],
+      "score": "Push-ups i siste sett. De tre første settene skal føles greie. Er de tunge, ta 3 færre."
+     },
+     "ph": "F.eks. 15",
+     "snacks": [
+      [
+       "Knebøy med stopp",
+       "Hold 2 sekunder nederst. Færre reps enn forrige uke er riktig."
+      ],
+      [
+       "Tåhev på ett bein",
+       "30 sekunder per bein. Hold i en vegg."
+      ],
+      [
+       "Sideplanke",
+       "30 sekunder per side. På knær hvis du trenger det."
+      ]
+     ]
+    },
+    {
+     "short": "Ons",
+     "day": "Onsdag",
+     "name": "Åtteren",
+     "dur": "10 min",
+     "C": {
+      "fmt": "AMRAP 8:00 · så mange runder du rekker",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Marsj på stedet"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "3 inchworm og 5 rolige knebøy",
+          "3 inchworm og 5 rolige knebøy",
+          "3 inchworm og 5 rolige knebøy",
+          "3 inchworm og 5 rolige knebøy",
+          "5 knebøy ned til stol og 5 armsirkler hver vei"
+         ]
+        },
+        {
+         "s": 480,
+         "r": 2,
+         "v": [
+          "8 burpees, 16 utfall, 40 høye kneløft",
+          "7 burpees, 14 utfall, 36 høye kneløft",
+          "6 burpees, 12 utfall, 30 høye kneløft",
+          "5 step-back burpees, 10 utfall, 24 høye kneløft",
+          "4 step-back burpees, 8 utfall, 20 høye kneløft i gange"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Marsj på stedet"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "3 inchworm og 5 rolige knebøy",
+        "3 inchworm og 5 rolige knebøy",
+        "3 inchworm og 5 rolige knebøy",
+        "3 inchworm og 5 rolige knebøy",
+        "5 knebøy ned til stol og 5 armsirkler hver vei"
+       ],
+       [
+        "Hver runde: burpees",
+        "8",
+        "7",
+        "6",
+        "5 step-back",
+        "4 step-back"
+       ],
+       [
+        "Så: utfall bakover, vekslende",
+        "16",
+        "14",
+        "12",
+        "10",
+        "8 med støtte"
+       ],
+       [
+        "Så: høye kneløft, tell hvert bein",
+        "40",
+        "36",
+        "30",
+        "24",
+        "20 i gange"
+       ]
+      ],
+      "score": "Hele runder pluss reps i den siste. Start i en fart du kan holde i åtte minutter."
+     },
+     "ph": "F.eks. 6+10",
+     "snacks": [
+      [
+       "Knebøy med stopp",
+       "Hold 2 sekunder nederst. Færre reps enn forrige uke er riktig."
+      ],
+      [
+       "Push-ups, rolig ned",
+       "3 sekunder ned, vanlig fart opp. På knær eller mot kjøkkenbenken går fint."
+      ],
+      [
+       "Seteløft på ett bein",
+       "30 sekunder per bein. Begge beina i gulvet er lettere."
+      ]
+     ]
+    },
+    {
+     "short": "Tor",
+     "day": "Torsdag",
+     "name": "Stolminuttet",
+     "dur": "8 min",
+     "optional": true,
+     "C": {
+      "fmt": "8:00 EMOM · 2 runder · rolig",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "16 step-ups på stol",
+          "14 step-ups på stol",
+          "12 step-ups på stol",
+          "10 step-ups på stol",
+          "10 step-ups på et trappetrinn"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "12 dips på stol",
+          "10 dips på stol",
+          "8 dips på stol",
+          "6 dips på stol",
+          "6 push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "12 supermann",
+          "12 supermann",
+          "10 supermann",
+          "10 supermann",
+          "8 supermann"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "25 s sideplanke per side",
+          "20 s sideplanke per side",
+          "20 s sideplanke per side",
+          "15 s sideplanke per side",
+          "15 s sideplanke per side, på knær"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "16 step-ups på stol",
+          "14 step-ups på stol",
+          "12 step-ups på stol",
+          "10 step-ups på stol",
+          "10 step-ups på et trappetrinn"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "12 dips på stol",
+          "10 dips på stol",
+          "8 dips på stol",
+          "6 dips på stol",
+          "6 push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "12 supermann",
+          "12 supermann",
+          "10 supermann",
+          "10 supermann",
+          "8 supermann"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "25 s sideplanke per side",
+          "20 s sideplanke per side",
+          "20 s sideplanke per side",
+          "15 s sideplanke per side",
+          "15 s sideplanke per side, på knær"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Step-ups på stol, vekslende",
+        "16",
+        "14",
+        "12",
+        "10",
+        "10 på et trappetrinn"
+       ],
+       [
+        "Dips på stol",
+        "12",
+        "10",
+        "8",
+        "6",
+        "6 push-ups mot benk"
+       ],
+       [
+        "Supermann",
+        "12",
+        "12",
+        "10",
+        "10",
+        "8"
+       ],
+       [
+        "Sideplanke, per side",
+        "25 s",
+        "20 s",
+        "20 s",
+        "15 s",
+        "15 s på knær"
+       ]
+      ],
+      "score": "Ingen score å jage. Bruk en stol som står støtt mot veggen."
+     },
+     "ph": "Gjort",
+     "snacks": [
+      [
+       "Trappegang",
+       "Opp og ned trappa i ett minutt. Har du ikke trapp, gå på et trinn eller marsjer på stedet."
+      ],
+      [
+       "Seteløft på ett bein",
+       "30 sekunder per bein. Begge beina i gulvet er lettere."
+      ],
+      [
+       "Wall sit",
+       "Ryggen mot veggen, lårene vannrett. Kort pause er lov."
+      ]
+     ]
+    },
+    {
+     "short": "Fre",
+     "day": "Fredag",
+     "name": "Tretti-tretti",
+     "dur": "10 min",
+     "optional": true,
+     "C": {
+      "fmt": "6 × 30 sekunder raskt · 30 sekunder rolig",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 120,
+         "r": 0,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Rolig jogg eller gange",
+          "Gange",
+          "Gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 1,
+         "v": [
+          "Løp fort",
+          "Løp",
+          "Løp i kontrollert fart",
+          "Jogg",
+          "Gå så fort du kan"
+         ]
+        },
+        {
+         "s": 30,
+         "r": 2,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Gange",
+          "Gange",
+          "Rolig gange"
+         ]
+        },
+        {
+         "s": 120,
+         "r": 3,
+         "v": [
+          "Rolig jogg",
+          "Rolig jogg",
+          "Rolig jogg eller gange",
+          "Gange",
+          "Gange"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Rolig ut, 2 minutter",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Rolig jogg eller gange",
+        "Gange",
+        "Gange"
+       ],
+       [
+        "30 sekunder raskt",
+        "Løp fort",
+        "Løp",
+        "Løp i kontrollert fart",
+        "Jogg",
+        "Gå så fort du kan"
+       ],
+       [
+        "30 sekunder rolig",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Gange",
+        "Gange",
+        "Rolig gange"
+       ],
+       [
+        "Rolig hjem, 2 minutter",
+        "Rolig jogg",
+        "Rolig jogg",
+        "Rolig jogg eller gange",
+        "Gange",
+        "Gange"
+       ]
+      ],
+      "score": "Klokka piper ved hvert bytte. Den sjette skal gå like fort som den første. Er det glatt, gå i motbakke eller trapp."
+     },
+     "ph": "Gjort",
+     "snacks": [
+      [
+       "Knebøy med stopp",
+       "Hold 2 sekunder nederst. Færre reps enn forrige uke er riktig."
+      ],
+      [
+       "Tåhev på ett bein",
+       "30 sekunder per bein. Hold i en vegg."
+      ],
+      [
+       "Sideplanke",
+       "30 sekunder per side. På knær hvis du trenger det."
+      ]
+     ]
+    },
+    {
+     "short": "Lør",
+     "day": "Lørdag",
+     "name": "Fire stasjoner",
+     "dur": "10 min",
+     "optional": true,
+     "C": {
+      "fmt": "4 × 1:00 maks · 1:00 hvile mellom",
+      "timer": {
+       "t": "seg",
+       "s": [
+        {
+         "s": 60,
+         "r": 0,
+         "v": [
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Rolig jogg på stedet",
+          "Marsj på stedet"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 1,
+         "v": [
+          "5 rolige knebøy og 3 inchworm",
+          "5 rolige knebøy og 3 inchworm",
+          "5 rolige knebøy og 3 inchworm",
+          "5 rolige knebøy og 3 inchworm",
+          "5 knebøy ned til stol og 5 armsirkler hver vei"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 2,
+         "v": [
+          "Maks knebøyhopp",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks luftknebøy",
+          "Maks knebøy ned til stol"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 3,
+         "v": [
+          "Maks push-ups",
+          "Maks push-ups",
+          "Maks push-ups",
+          "Maks push-ups på knær",
+          "Maks push-ups mot benk"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 4,
+         "v": [
+          "Maks utfallshopp",
+          "Maks utfall bakover",
+          "Maks utfall bakover",
+          "Maks utfall bakover",
+          "Maks utfall med støtte"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile",
+          "Hvile"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 5,
+         "v": [
+          "Maks burpees",
+          "Maks burpees",
+          "Maks burpees",
+          "Maks step-back burpees",
+          "Maks step-back burpees"
+         ]
+        },
+        {
+         "s": 60,
+         "r": 6,
+         "v": [
+          "Gå rolig og regn sammen",
+          "Gå rolig og regn sammen",
+          "Gå rolig og regn sammen",
+          "Gå rolig og regn sammen",
+          "Gå rolig og regn sammen"
+         ]
+        }
+       ]
+      },
+      "rows": [
+       [
+        "Oppstart, minutt 1",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Rolig jogg på stedet",
+        "Marsj på stedet"
+       ],
+       [
+        "Oppstart, minutt 2",
+        "5 rolige knebøy og 3 inchworm",
+        "5 rolige knebøy og 3 inchworm",
+        "5 rolige knebøy og 3 inchworm",
+        "5 rolige knebøy og 3 inchworm",
+        "5 knebøy ned til stol og 5 armsirkler hver vei"
+       ],
+       [
+        "Stasjon 1",
+        "Maks knebøyhopp",
+        "Maks luftknebøy",
+        "Maks luftknebøy",
+        "Maks luftknebøy",
+        "Maks knebøy ned til stol"
+       ],
+       [
+        "Stasjon 2",
+        "Maks push-ups",
+        "Maks push-ups",
+        "Maks push-ups",
+        "Maks push-ups på knær",
+        "Maks push-ups mot benk"
+       ],
+       [
+        "Stasjon 3",
+        "Maks utfallshopp",
+        "Maks utfall bakover",
+        "Maks utfall bakover",
+        "Maks utfall bakover",
+        "Maks utfall med støtte"
+       ],
+       [
+        "Stasjon 4",
+        "Maks burpees",
+        "Maks burpees",
+        "Maks burpees",
+        "Maks step-back burpees",
+        "Maks step-back burpees"
+       ],
+       [
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile",
+        "Hvile"
+       ]
+      ],
+      "score": "Alle reps på de fire stasjonene lagt sammen."
+     },
+     "ph": "F.eks. 118",
+     "snacks": [
+      [
+       "Trappegang",
+       "Opp og ned trappa i ett minutt. Har du ikke trapp, gå på et trinn eller marsjer på stedet."
+      ],
+      [
+       "Push-ups, rolig ned",
+       "3 sekunder ned, vanlig fart opp. På knær eller mot kjøkkenbenken går fint."
+      ],
+      [
+       "Seteløft på ett bein",
+       "30 sekunder per bein. Begge beina i gulvet er lettere."
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
